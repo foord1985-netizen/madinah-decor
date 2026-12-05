@@ -3,71 +3,80 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>معرض تصاميم بديل الرخام (16 موديل) | المدينة للديكور الرياض</title>
+  <title>معرض بديل الرخام | المدينة للديكور</title>
+  <!-- ضع كود تتبع إعلانات جوجل (Google Tag / Event Snippet) هنا -->
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800;900&display=swap" rel="stylesheet" />
   <style>
-    :root { --bg-warm: #fff8f2; --peach-top: #f7a46c; --navy: #0c1f3f; --gold: #d49b35; --orange-btn: #eb7a28; --green-wa: #10b981; --border: #f1dccb; }
+    :root { --bg: #f1f5f9; --surface: #ffffff; --navy: #0f172a; --blue: #1d4ed8; --wa: #16a34a; --muted: #475569; --line: #e2e8f0; }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
-    body { background: var(--bg-warm); color: var(--navy); padding-bottom: 76px; }
-    .container { max-width: 1120px; margin: 0 auto; padding: 0 18px; }
-    header { background: #fff; box-shadow: 0 4px 20px rgba(12,31,63,0.06); position: sticky; top: 0; z-index: 100; }
-    .nav-top { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border); }
-    .brand-box { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); font-weight: 900; }
-    .brand-box img { width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--gold); }
-    .nav-links { display: flex; gap: 6px; overflow-x: auto; padding: 8px 0; }
-    .nav-links a { text-decoration: none; color: var(--navy); font-weight: 700; font-size: 0.88rem; padding: 6px 12px; border-radius: 8px; white-space: nowrap; }
-    .nav-links a.active, .nav-links a:hover { background: var(--navy); color: #fff; }
-    .page-banner { background: linear-gradient(180deg, var(--peach-top), var(--bg-warm)); padding: 36px 0; text-align: center; }
-    .page-banner h1 { font-size: 2rem; font-weight: 900; }
-    .grid-16 { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; padding: 24px 0; }
-    .card { background: #fff; border-radius: 18px; overflow: hidden; border: 1px solid var(--border); box-shadow: 0 8px 20px rgba(0,0,0,0.05); }
-    .card img { width: 100%; height: 240px; object-fit: cover; display: block; background: #f3e8df; }
-    .card-body { padding: 14px; display: flex; justify-content: space-between; align-items: center; }
-    .card-body a { background: var(--orange-btn); color: #fff; text-decoration: none; padding: 7px 14px; border-radius: 8px; font-weight: 800; font-size: 0.85rem; }
-    .sticky-bar { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 2px solid var(--orange-btn); padding: 10px; display: flex; justify-content: center; gap: 12px; }
-    .sticky-bar a { flex: 1; max-width: 240px; text-align: center; padding: 11px; border-radius: 12px; font-weight: 900; text-decoration: none; color: #fff; }
+    body { background: var(--bg); color: var(--navy); padding-bottom: 78px; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+    header { background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 100; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; gap: 10px; }
+    .site-title { font-size: 1.2rem; font-weight: 900; color: var(--navy); text-decoration: none; }
+    .quick-actions { display: flex; gap: 8px; }
+    .btn-call { background: var(--blue); color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 10px; font-weight: 800; font-size: 0.88rem; }
+    .btn-wa { background: var(--wa); color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 10px; font-weight: 800; font-size: 0.88rem; }
+    .nav-strip { display: flex; gap: 6px; overflow-x: auto; padding: 8px 0 12px; scrollbar-width: none; }
+    .nav-strip a { text-decoration: none; color: var(--muted); background: var(--bg); padding: 7px 12px; border-radius: 9px; font-weight: 800; font-size: 0.85rem; white-space: nowrap; }
+    .nav-strip a.active, .nav-strip a:hover { background: var(--navy); color: #fff; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; margin-top: 20px; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+    .card img { width: 100%; height: 210px; object-fit: cover; display: block; background: #e2e8f0; }
+    .foot { padding: 12px; display: flex; justify-content: space-between; align-items: center; }
+    .foot a { background: var(--wa); color: #fff; text-decoration: none; padding: 6px 12px; border-radius: 8px; font-weight: 800; font-size: 0.82rem; }
+    .sticky-footer { position: fixed; bottom: 0; left: 0; right: 0; background: var(--surface); border-top: 1px solid var(--line); padding: 10px 14px; display: flex; gap: 10px; justify-content: center; z-index: 200; }
+    .sticky-footer a { flex: 1; max-width: 240px; text-align: center; text-decoration: none; color: #fff; padding: 11px; border-radius: 11px; font-weight: 900; }
   </style>
 </head>
 <body>
   <header>
-    <div class="container">
-      <div class="nav-top">
-        <a href="index.html" class="brand-box"><img src="logo.png" alt="المدينة للديكور" /><span>المدينة للديكور</span></a>
-        <a href="tel:0530395663" style="background:var(--orange-btn); color:#fff; padding:8px 14px; border-radius:10px; text-decoration:none; font-weight:800;">0530395663</a>
+    <div class="wrap">
+      <div class="top-bar">
+        <a href="index.html" class="site-title">معرض بديل الرخام — المدينة للديكور</a>
+        <div class="quick-actions">
+          <a href="tel:0530395663" class="btn-call">0530395663</a>
+          <a href="https://wa.me/966530395663" target="_blank" class="btn-wa">واتساب</a>
+        </div>
       </div>
-      <nav class="nav-links">
+      <nav class="nav-strip">
         <a href="index.html">الرئيسية</a>
-        <a href="gallery.html" class="active">معرض الصور (16 تصميم)</a>
-        <a href="sizes.html">المقاسات والمواصفات</a>
-        <a href="calculator.html">حاسبة الألواح</a>
-        <a href="about.html">مميزاتنا والضمان</a>
-        <a href="contact.html">تواصل والكتالوج</a>
+        <a href="gallery.html" class="active">معرض بديل الرخام</a>
+        <a href="wallpaper-marble.html">ورق حائط بديل الرخام</a>
+        <a href="wallpaper-hotel.html">ورق حائط فندقي</a>
+        <a href="wallpaper-kids.html">ورق حائط أطفال</a>
+        <a href="cladding.html">كلادينج</a>
       </nav>
     </div>
   </header>
-  <div class="page-banner">
-    <div class="container">
-      <h1>تشكيلة بديل الرخام PVC الفاخرة (16 تصميماً)</h1>
-      <p>اختر الرقم المناسب لمجلسك أو صالتك واضغط لطلبه مع التوريد والتركيب بالرياض</p>
-    </div>
+
+  <main class="wrap">
+    <div class="grid" id="all-cards"></div>
+  </main>
+
+  <div class="sticky-footer">
+    <a href="tel:0530395663" style="background: var(--blue);">اتصال: 0530395663</a>
+    <a href="https://wa.me/966530395663" target="_blank" style="background: var(--wa);">واتساب فوري</a>
   </div>
-  <div class="container">
-    <div class="grid-16" id="full-gallery"></div>
-  </div>
-  <div class="sticky-bar">
-    <a href="tel:0530395663" style="background:var(--navy);">اتصل الآن: 0530395663</a>
-    <a href="https://wa.me/966530395663" target="_blank" style="background:var(--green-wa);">واتساب فوري</a>
-  </div>
+
   <script>
-    const el = document.getElementById('full-gallery');
-    for (let i = 1; i <= 16; i++) {
-      const msg = encodeURIComponent(`السلام عليكم المدينة للديكور، أرغب في طلب بديل الرخام تصميم رقم (${i}) بالرياض.`);
-      el.innerHTML += `
+    function smartImg(img, num) {
+      const list = ['jpeg', 'jpg', 'png', 'webp'];
+      const i = Number(img.dataset.step || 0);
+      if (i < list.length) {
+        img.dataset.step = i + 1;
+        img.src = `images/${num}.${list[i]}`;
+      }
+    }
+    const wrap = document.getElementById('all-cards');
+    for (let n = 1; n <= 16; n++) {
+      const txt = encodeURIComponent(`السلام عليكم المدينة للديكور، أرغب في طلب بديل الرخام رقم (${n}) بالرياض.`);
+      wrap.innerHTML += `
         <div class="card">
-          <img src="images/${i}.jpg" alt="بديل الرخام رقم ${i}" loading="lazy" />
-          <div class="card-body">
-            <strong>تصميم رقم #${i}</strong>
-            <a href="https://wa.me/966530395663?text=${msg}" target="_blank">احجز هذا التصميم</a>
+          <img src="images/${n}.jpeg" data-step="1" onerror="smartImg(this, ${n})" alt="تصميم ${n}" loading="lazy" />
+          <div class="foot">
+            <strong>تصميم #${n}</strong>
+            <a href="https://wa.me/966530395663?text=${txt}" target="_blank">اطلب الآن</a>
           </div>
         </div>
       `;
