@@ -3,41 +3,69 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ورق الحائط للأطفال | المدينة للديكور</title>
-  <!-- ضع كود تتبع إعلانات جوجل (Google Tag / Event Snippet) هنا -->
+  <title>ورق الحائط للأطفال — المدينة للديكور</title>
+
+  <!-- Google Tag / Ads (AW-17608324927) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=AW-17608324927"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-17608324927');
+
+    function trackLeadEvent(channel, labelText) {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: channel === 'call' ? 'phone_call_click' : 'whatsapp_chat_click',
+        contact_channel: channel,
+        contact_label: labelText || channel,
+        send_to: 'AW-17608324927'
+      });
+      if (typeof gtag === 'function') {
+        gtag('event', channel === 'call' ? 'contact_call' : 'contact_whatsapp', {
+          event_category: 'lead_conversion',
+          event_label: labelText || channel,
+          value: 1,
+          currency: 'SAR'
+        });
+      }
+    }
+  </script>
+
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800;900&display=swap" rel="stylesheet" />
   <style>
-    :root { --bg: #f1f5f9; --surface: #ffffff; --navy: #0f172a; --blue: #1d4ed8; --wa: #16a34a; --muted: #475569; --line: #e2e8f0; }
+    :root { --bg: #eef2f6; --card: #ffffff; --ink: #111827; --sub: #4b5563; --line: #dbe2ea; --accent: #1e3a8a; --wa: #15803d; }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
-    body { background: var(--bg); color: var(--navy); padding-bottom: 78px; }
-    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
-    header { background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 100; }
-    .top-bar { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; gap: 10px; }
-    .site-title { font-size: 1.2rem; font-weight: 900; color: var(--navy); text-decoration: none; }
-    .quick-actions { display: flex; gap: 8px; }
-    .btn-call { background: var(--blue); color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 10px; font-weight: 800; font-size: 0.88rem; }
-    .btn-wa { background: var(--wa); color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 10px; font-weight: 800; font-size: 0.88rem; }
-    .nav-strip { display: flex; gap: 6px; overflow-x: auto; padding: 8px 0 12px; scrollbar-width: none; }
-    .nav-strip a { text-decoration: none; color: var(--muted); background: var(--bg); padding: 7px 12px; border-radius: 9px; font-weight: 800; font-size: 0.85rem; white-space: nowrap; }
-    .nav-strip a.active, .nav-strip a:hover { background: var(--navy); color: #fff; }
-    .box { background: var(--surface); border: 1px dashed #94a3b8; border-radius: 18px; padding: 36px 20px; margin-top: 20px; text-align: center; }
-    .box h1 { font-size: 1.5rem; font-weight: 900; margin-bottom: 8px; }
-    .box p { color: var(--muted); margin-bottom: 18px; }
-    .sticky-footer { position: fixed; bottom: 0; left: 0; right: 0; background: var(--surface); border-top: 1px solid var(--line); padding: 10px 14px; display: flex; gap: 10px; justify-content: center; z-index: 200; }
-    .sticky-footer a { flex: 1; max-width: 240px; text-align: center; text-decoration: none; color: #fff; padding: 11px; border-radius: 11px; font-weight: 900; }
+    body { background: var(--bg); color: var(--ink); padding-bottom: 76px; }
+    .container { max-width: 1020px; margin: 0 auto; padding: 0 16px; }
+    .topbar { background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 50; }
+    .topbar-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 0; }
+    .brand { font-size: 1.15rem; font-weight: 900; color: var(--ink); text-decoration: none; }
+    .actions { display: flex; gap: 8px; }
+    .btn { display: inline-flex; align-items: center; text-decoration: none; font-weight: 800; font-size: 0.88rem; padding: 8px 14px; border-radius: 8px; }
+    .btn-call { background: var(--accent); color: #fff; }
+    .btn-wa { background: var(--wa); color: #fff; }
+    .menu { display: flex; gap: 6px; overflow-x: auto; padding: 0 0 10px; scrollbar-width: none; }
+    .menu a { text-decoration: none; font-size: 0.84rem; font-weight: 800; color: var(--sub); background: var(--bg); padding: 6px 12px; border-radius: 8px; white-space: nowrap; }
+    .menu a.active, .menu a:hover { background: var(--ink); color: #fff; }
+    .box { background: var(--card); border: 1px dashed #cbd5e1; border-radius: 14px; padding: 32px 20px; margin-top: 16px; text-align: center; }
+    .box h1 { font-size: 1.4rem; font-weight: 900; margin-bottom: 8px; }
+    .box p { color: var(--sub); margin-bottom: 16px; }
+    .fixed-bar { position: fixed; bottom: 0; left: 0; right: 0; background: var(--card); border-top: 1px solid var(--line); padding: 10px 14px; display: flex; gap: 10px; justify-content: center; z-index: 90; }
+    .fixed-bar a { flex: 1; max-width: 240px; text-align: center; text-decoration: none; color: #fff; font-weight: 900; padding: 10px; border-radius: 9px; }
   </style>
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <div class="top-bar">
-        <a href="index.html" class="site-title">المدينة للديكور</a>
-        <div class="quick-actions">
-          <a href="tel:0530395663" class="btn-call">0530395663</a>
-          <a href="https://wa.me/966530395663" target="_blank" class="btn-wa">واتساب</a>
+  <header class="topbar">
+    <div class="container">
+      <div class="topbar-inner">
+        <a href="index.html" class="brand">المدينة للديكور</a>
+        <div class="actions">
+          <a href="tel:0530395663" onclick="trackLeadEvent('call', 'wk_header_call')" class="btn btn-call">اتصال: 0530395663</a>
+          <a href="https://wa.me/966530395663" target="_blank" onclick="trackLeadEvent('whatsapp', 'wk_header_wa')" class="btn btn-wa">واتساب</a>
         </div>
       </div>
-      <nav class="nav-strip">
+      <nav class="menu">
         <a href="index.html">الرئيسية</a>
         <a href="gallery.html">معرض بديل الرخام</a>
         <a href="wallpaper-marble.html">ورق حائط بديل الرخام</a>
@@ -48,20 +76,20 @@
     </div>
   </header>
 
-  <main class="wrap">
+  <main class="container">
     <section class="box">
       <h1>ورق الحائط للأطفال</h1>
-      <p>صفحة جاهزة لإضافة المحتوى والتصاميم الخاصة بقسم ورق الحائط للأطفال.</p>
-      <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
-        <a href="tel:0530395663" class="btn-call">اتصال: 0530395663</a>
-        <a href="https://wa.me/966530395663" target="_blank" class="btn-wa">واتساب مباشر</a>
+      <p>صفحة مخصصة وجاهزة لتعبئة المحتوى والتصاميم لاحقاً.</p>
+      <div class="actions" style="justify-content:center;">
+        <a href="tel:0530395663" onclick="trackLeadEvent('call', 'wk_box_call')" class="btn btn-call">اتصال: 0530395663</a>
+        <a href="https://wa.me/966530395663" target="_blank" onclick="trackLeadEvent('whatsapp', 'wk_box_wa')" class="btn btn-wa">واتساب مباشر</a>
       </div>
     </section>
   </main>
 
-  <div class="sticky-footer">
-    <a href="tel:0530395663" style="background: var(--blue);">اتصال: 0530395663</a>
-    <a href="https://wa.me/966530395663" target="_blank" style="background: var(--wa);">واتساب فوري</a>
+  <div class="fixed-bar">
+    <a href="tel:0530395663" onclick="trackLeadEvent('call', 'wk_sticky_call')" style="background: var(--accent);">اتصال: 0530395663</a>
+    <a href="https://wa.me/966530395663" target="_blank" onclick="trackLeadEvent('whatsapp', 'wk_sticky_wa')" style="background: var(--wa);">واتساب فوري</a>
   </div>
 </body>
 </html>
