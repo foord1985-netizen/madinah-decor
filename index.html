@@ -5,31 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>المدينة للديكور — بديل الرخام PVC بالرياض</title>
 
-  <!-- Google Tag / Ads (AW-17608324927) -->
+  <!-- Google Tag (AW-17608324927) -->
   <script async src="https://www.googletagmanager.com/gtm.js?id=AW-17608324927"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'AW-17608324927');
-
-    function trackLeadEvent(channel, labelText) {
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({
-        event: channel === 'call' ? 'phone_call_click' : 'whatsapp_chat_click',
-        contact_channel: channel,
-        contact_label: labelText || channel,
-        send_to: 'AW-17608324927'
-      });
-      if (typeof gtag === 'function') {
-        gtag('event', channel === 'call' ? 'contact_call' : 'contact_whatsapp', {
-          event_category: 'lead_conversion',
-          event_label: labelText || channel,
-          value: 1,
-          currency: 'SAR'
-        });
-      }
-    }
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -38,69 +20,102 @@
 
   <style>
     :root {
-      --bg: #eef2f6;
+      --mint-bg: #a7d7c5;
+      --mint-soft: #d5ede3;
+      --teal-dark: #0f5c4c;
+      --teal-mid: #167a65;
       --card: #ffffff;
-      --ink: #111827;
-      --sub: #4b5563;
-      --line: #dbe2ea;
-      --accent: #1e3a8a;
-      --accent-2: #b45309;
-      --wa: #15803d;
+      --ink: #0f2924;
+      --muted: #47625c;
+      --line: #cce3da;
+      --wa: #128c56;
+      --call: #0f5c4c;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
-    body { background: var(--bg); color: var(--ink); line-height: 1.65; padding-bottom: 76px; }
-    .container { max-width: 1020px; margin: 0 auto; padding: 0 16px; }
+    body { background: var(--mint-soft); color: var(--ink); line-height: 1.65; padding-bottom: 78px; }
+    .wrap { max-width: 1060px; margin: 0 auto; padding: 0 16px; }
 
-    .topbar { background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 50; }
-    .topbar-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 0; }
-    .brand { font-size: 1.15rem; font-weight: 900; color: var(--ink); text-decoration: none; }
-    .actions { display: flex; gap: 8px; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 800; font-size: 0.88rem; padding: 8px 14px; border-radius: 8px; border: 1px solid transparent; cursor: pointer; }
-    .btn-call { background: var(--accent); color: #fff; }
-    .btn-wa { background: var(--wa); color: #fff; }
-    .btn-outline { background: var(--card); color: var(--ink); border-color: var(--line); }
+    /* Top Bar & Horizontal Pill Menu */
+    .header-box { background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 80; box-shadow: 0 2px 12px rgba(15,92,76,0.06); }
+    .top-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; }
+    .brand-txt { font-size: 1.15rem; font-weight: 900; color: var(--teal-dark); text-decoration: none; }
+    .brand-txt small { display: block; font-size: 0.78rem; color: var(--muted); font-weight: 700; }
 
-    .menu { display: flex; gap: 6px; overflow-x: auto; padding: 0 0 10px; scrollbar-width: none; }
-    .menu a { text-decoration: none; font-size: 0.84rem; font-weight: 800; color: var(--sub); background: var(--bg); padding: 6px 12px; border-radius: 8px; white-space: nowrap; }
-    .menu a.active, .menu a:hover { background: var(--ink); color: #fff; }
+    .pill-nav { display: flex; gap: 6px; overflow-x: auto; padding: 4px 0 12px; scrollbar-width: none; }
+    .pill-nav a { text-decoration: none; font-size: 0.84rem; font-weight: 800; color: var(--ink); background: var(--mint-soft); border: 1px solid var(--line); padding: 6px 12px; border-radius: 999px; white-space: nowrap; }
+    .pill-nav a.active, .pill-nav a:hover { background: var(--teal-dark); color: #fff; border-color: var(--teal-dark); }
 
-    .box { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px; margin-top: 16px; }
-    .box h1 { font-size: 1.55rem; font-weight: 900; margin-bottom: 8px; }
-    .box p { color: var(--sub); font-size: 0.96rem; margin-bottom: 14px; }
+    /* Mint Hero Section like attached images */
+    .hero-mint { background: linear-gradient(180deg, var(--mint-bg) 0%, var(--mint-soft) 100%); padding: 26px 0 32px; }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 18px; align-items: center; }
+    @media (max-width: 820px) { .hero-grid { grid-template-columns: 1fr; } }
 
-    .specs { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 14px 0 18px; }
-    .spec-item { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
-    .spec-item strong { display: block; font-size: 0.92rem; color: var(--ink); }
-    .spec-item span { font-size: 0.84rem; color: var(--sub); }
+    .hero-kicker { display: inline-block; background: var(--teal-dark); color: #fff; font-size: 0.82rem; font-weight: 800; padding: 5px 14px; border-radius: 999px; margin-bottom: 10px; }
+    .hero-title { font-size: clamp(1.6rem, 3.5vw, 2.35rem); font-weight: 900; color: var(--ink); line-height: 1.3; margin-bottom: 10px; }
+    .hero-sub { color: var(--ink); font-size: 0.98rem; font-weight: 600; margin-bottom: 16px; }
 
-    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 12px; margin-top: 16px; }
-    .mini-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
-    .mini-card h2 { font-size: 1rem; font-weight: 900; }
-    .mini-card p { font-size: 0.86rem; color: var(--sub); margin: 0; }
-    .mini-card a { text-decoration: none; font-size: 0.86rem; font-weight: 800; color: var(--accent); }
+    .btn-wa-pill { display: inline-flex; align-items: center; gap: 8px; background: var(--wa); color: #fff; text-decoration: none; font-weight: 900; font-size: 0.98rem; padding: 11px 22px; border-radius: 999px; box-shadow: 0 6px 18px rgba(18,140,86,0.25); }
+    .btn-call-pill { display: inline-flex; align-items: center; gap: 8px; background: var(--teal-dark); color: #fff; text-decoration: none; font-weight: 900; font-size: 0.95rem; padding: 11px 20px; border-radius: 999px; }
 
-    .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 12px; margin-top: 12px; }
-    .pic-card { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
-    .pic-card img { width: 100%; height: 185px; object-fit: cover; display: block; background: #e5e7eb; }
-    .pic-bar { padding: 10px; display: flex; justify-content: space-between; align-items: center; background: var(--card); }
-    .pic-bar span { font-size: 0.85rem; font-weight: 800; }
-    .pic-bar a { background: var(--wa); color: #fff; text-decoration: none; font-size: 0.8rem; font-weight: 800; padding: 5px 10px; border-radius: 7px; }
+    /* White Feature Card on right */
+    .offer-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; box-shadow: 0 10px 26px rgba(15,92,76,0.08); text-align: center; }
+    .offer-tag { display: inline-block; background: #e6f6ef; color: var(--teal-dark); font-size: 0.8rem; font-weight: 800; padding: 4px 12px; border-radius: 999px; margin-bottom: 8px; }
+    .offer-card h2 { font-size: 1.3rem; font-weight: 900; color: var(--ink); margin-bottom: 6px; }
+    .offer-card p { font-size: 0.88rem; color: var(--muted); margin-bottom: 14px; }
+    .size-box { background: #f4fbf8; border: 1px dashed var(--teal-mid); border-radius: 12px; padding: 10px; margin-bottom: 14px; font-weight: 800; font-size: 0.92rem; color: var(--teal-dark); }
 
-    .fixed-bar { position: fixed; bottom: 0; left: 0; right: 0; background: var(--card); border-top: 1px solid var(--line); padding: 10px 14px; display: flex; gap: 10px; justify-content: center; z-index: 90; }
-    .fixed-bar a { flex: 1; max-width: 240px; text-align: center; text-decoration: none; color: #fff; font-weight: 900; padding: 10px; border-radius: 9px; }
+    /* 4 Quick Feature Chips like Image 2 */
+    .chips-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin-top: 18px; }
+    .chip-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+    .chip-card strong { display: block; font-size: 0.92rem; color: var(--teal-dark); font-weight: 900; }
+    .chip-card span { font-size: 0.82rem; color: var(--muted); }
+
+    /* Interactive Area / Panel Estimator Card like Image 4 */
+    .section-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px; margin-top: 18px; box-shadow: 0 6px 20px rgba(15,92,76,0.05); }
+    .section-card h2 { font-size: 1.25rem; font-weight: 900; color: var(--ink); margin-bottom: 6px; }
+    .section-card p.lead { font-size: 0.92rem; color: var(--muted); margin-bottom: 16px; }
+
+    .est-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: center; }
+    @media (max-width: 760px) { .est-grid { grid-template-columns: 1fr; } }
+    .slider-box { background: #f7fcfa; border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+    .slider-val { font-size: 1.5rem; font-weight: 900; color: var(--teal-dark); margin: 4px 0 10px; }
+    input[type="range"] { width: 100%; accent-color: var(--teal-dark); cursor: pointer; }
+
+    .result-panel { background: var(--teal-dark); color: #fff; border-radius: 16px; padding: 20px; text-align: center; }
+    .result-panel small { color: var(--mint-bg); font-weight: 700; display: block; }
+    .result-panel strong { font-size: 1.85rem; font-weight: 900; display: block; margin: 6px 0; }
+    .result-panel p { font-size: 0.86rem; color: #e2f5ed; margin-bottom: 14px; }
+
+    /* Sub-pages Cards */
+    .pages-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 12px; margin-top: 14px; }
+    .sub-box { background: #f8fcfb; border: 1px solid var(--line); border-radius: 12px; padding: 15px; }
+    .sub-box h3 { font-size: 0.98rem; font-weight: 900; color: var(--ink); margin-bottom: 4px; }
+    .sub-box p { font-size: 0.84rem; color: var(--muted); margin-bottom: 10px; }
+    .sub-box a { text-decoration: none; font-size: 0.85rem; font-weight: 800; color: var(--teal-dark); }
+
+    /* Gallery Preview */
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(205px, 1fr)); gap: 12px; margin-top: 14px; }
+    .g-item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+    .g-item img { width: 100%; height: 185px; object-fit: cover; display: block; background: #e6f4ee; }
+    .g-foot { padding: 10px; display: flex; justify-content: space-between; align-items: center; }
+    .g-foot span { font-size: 0.85rem; font-weight: 800; }
+    .g-foot a { background: var(--wa); color: #fff; text-decoration: none; font-size: 0.8rem; font-weight: 800; padding: 5px 10px; border-radius: 999px; }
+
+    .sticky-cta { position: fixed; bottom: 0; left: 0; right: 0; background: var(--card); border-top: 1px solid var(--line); padding: 10px 14px; display: flex; gap: 10px; justify-content: center; z-index: 95; }
+    .sticky-cta a { flex: 1; max-width: 240px; text-align: center; text-decoration: none; color: #fff; font-weight: 900; padding: 10px; border-radius: 999px; }
   </style>
 </head>
 <body>
-  <header class="topbar">
-    <div class="container">
-      <div class="topbar-inner">
-        <a href="index.html" class="brand">المدينة للديكور — الرياض</a>
-        <div class="actions">
-          <a href="tel:0530395663" onclick="trackLeadEvent('call', 'header_call')" class="btn btn-call">اتصال: 0530395663</a>
-          <a href="https://wa.me/966530395663?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%84%D9%84%D8%AF%D9%8A%D9%83%D9%88%D1%81%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%A7%D9%84%D8%B1%D8%AE%D8%A7%D9%85." target="_blank" onclick="trackLeadEvent('whatsapp', 'header_whatsapp')" class="btn btn-wa">واتساب</a>
+  <header class="header-box">
+    <div class="wrap">
+      <div class="top-row">
+        <a href="index.html" class="brand-txt">المدينة للديكور <small>بديل الرخام PVC بالرياض • توريد وتركيب أو استلام من السلي</small></a>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <a href="tel:0530395663" data-track="call" class="btn-call-pill" style="padding:7px 15px; font-size:0.86rem;">اتصال: 0530395663</a>
+          <a href="https://wa.me/966530395663?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%84%D9%84%D8%AF%D9%8A%D9%83%D9%88%D8%B1%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%A7%D9%84%D8%B1%D8%AE%D8%A7%D9%85." target="_blank" data-track="whatsapp" class="btn-wa-pill" style="padding:7px 15px; font-size:0.86rem;">واتساب فوري</a>
         </div>
       </div>
-      <nav class="menu">
+      <nav class="pill-nav">
         <a href="index.html" class="active">الرئيسية</a>
         <a href="gallery.html">معرض بديل الرخام</a>
         <a href="wallpaper-marble.html">ورق حائط بديل الرخام</a>
@@ -111,113 +126,207 @@
     </div>
   </header>
 
-  <main class="container">
-    <section class="box">
-      <h1>بديل الرخام PVC بالرياض — توريد وتركيب أو استلام</h1>
-      <p>ألواح بديل الرخام بمقاسات 122×244 سم و 122×290 سم، بضمان يصل إلى 20 سنة، مع خدمة التوريد والتركيب في الرياض أو الاستلام المباشر من السلي.</p>
+  <section class="hero-mint">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="hero-kicker">توريد وتركيب في الرياض • ضمان حتى 20 سنة</span>
+          <h1 class="hero-title">بديل الرخام PVC بالرياض بتشطيب فندقي بدون تكسير!</h1>
+          <p class="hero-sub">ألواح بديل الرخام بعروق ليزرية للمجالس وخلفيات الشاشات والمداخل. اختر التوريد مع التركيب في الرياض أو الاستلام المباشر من السلي.</p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a href="https://wa.me/966530395663?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%84%D9%84%D8%AF%D9%8A%D9%83%D9%88%D8%B1%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%A7%D9%84%D8%B1%D8%AE%D8%A7%D9%85." target="_blank" data-track="whatsapp" class="btn-wa-pill">اطلب عبر واتساب الآن</a>
+            <a href="tel:0530395663" data-track="call" class="btn-call-pill">اتصال: 0530395663</a>
+            <a href="https://drive.google.com/file/d/1-dUw7Y8NqF0--g9lWHGGtZS7a6_joff-/view?usp=drivesdk" target="_blank" style="display:inline-flex; align-items:center; background:#fff; color:var(--ink); border:1px solid var(--line); padding:10px 18px; border-radius:999px; font-weight:800; text-decoration:none; font-size:0.9rem;">الكتالوج PDF</a>
+          </div>
+        </div>
 
-      <div class="specs">
-        <div class="spec-item">
-          <strong>المقاسات المتوفرة</strong>
-          <span>122×244 سم و 122×290 سم</span>
-        </div>
-        <div class="spec-item">
-          <strong>الضمان</strong>
-          <span>ضمان ثبات لون حتى 20 سنة</span>
-        </div>
-        <div class="spec-item">
-          <strong>الخدمة في الرياض</strong>
-          <span>توريد وتركيب أو استلام من السلي</span>
+        <div class="offer-card">
+          <span class="offer-tag">المقاسات المتوفرة فوراً</span>
+          <h2>بديل الرخام PVC</h2>
+          <p>مناسب للفلل والشقق والمجالس والمكاتب في الرياض</p>
+          <div class="size-box">122×244 سم &nbsp;|&nbsp; 122×290 سم</div>
+          <a href="https://wa.me/966530395663?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%20%D8%A3%D9%84%D9%88%D8%A7%D8%AD%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%A7%D9%84%D8%B1%D8%AE%D8%A7%D9%85." target="_blank" data-track="whatsapp" class="btn-wa-pill" style="width:100%; justify-content:center;">احجز أو استفسر واتساب</a>
         </div>
       </div>
 
-      <div class="actions" style="flex-wrap: wrap;">
-        <a href="tel:0530395663" onclick="trackLeadEvent('call', 'hero_call')" class="btn btn-call">اتصل الآن: 0530395663</a>
-        <a href="https://wa.me/966530395663?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%84%D9%84%D8%AF%D9%8A%D9%83%D9%88%D1%81%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%A7%D9%84%D8%B1%D8%AE%D8%A7%D9%85." target="_blank" onclick="trackLeadEvent('whatsapp', 'hero_whatsapp')" class="btn btn-wa">تواصل واتساب: 0530395663</a>
-        <a href="https://drive.google.com/file/d/1-dUw7Y8NqF0--g9lWHGGtZS7a6_joff-/view?usp=drivesdk" target="_blank" onclick="trackLeadEvent('whatsapp', 'catalog_pdf')" class="btn btn-outline">الكتالوج (PDF)</a>
-        <a href="gallery.html" class="btn btn-outline">معرض الصور</a>
+      <div class="chips-row">
+        <div class="chip-card">
+          <strong>ضمان حتى 20 سنة</strong>
+          <span>ثبات لون ولمعان وجودة خامة</span>
+        </div>
+        <div class="chip-card">
+          <strong>تركيب بدون تكسير</strong>
+          <span>تنفيذ نظيف وسريع في الرياض</span>
+        </div>
+        <div class="chip-card">
+          <strong>توريد أو استلام من السلي</strong>
+          <span>مرونة كاملة في التوريد والتركيب</span>
+        </div>
+        <div class="chip-card">
+          <strong>مقاوم للماء والرطوبة</strong>
+          <span>مناسب للمجالس والمداخل وغيرها</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <section class="section-card">
+      <h2>احسب عدد ألواح بديل الرخام لجدارك</h2>
+      <p class="lead">حرّك عرض الجدار لمعرفة العدد التقديري للألواح وأرسله مباشرة عبر الواتساب.</p>
+      <div class="est-grid">
+        <div class="slider-box">
+          <label for="wRange" style="font-weight:800; display:block;">عرض الجدار (بالمتر):</label>
+          <div class="slider-val" id="wText">4.0 متر</div>
+          <input type="range" id="wRange" min="1" max="15" step="0.5" value="4" oninput="updateEst()" />
+          <label for="sizeSel" style="font-weight:800; display:block; margin-top:12px;">المقاس:</label>
+          <select id="sizeSel" onchange="updateEst()" style="width:100%; padding:9px; border-radius:9px; border:1px solid var(--line); margin-top:4px; font-weight:700;">
+            <option value="122×290 سم">122×290 سم (للأسقف المرتفعة)</option>
+            <option value="122×244 سم">122×244 سم (المقاس القياسي)</option>
+          </select>
+        </div>
+        <div class="result-panel">
+          <small>الكمية التقديرية المطلوبة</small>
+          <strong id="panelCount">4 ألواح</strong>
+          <p id="panelDesc">مقاس 122×290 سم • توريد وتركيب بالرياض أو استلام من السلي</p>
+          <a id="waEstLink" href="#" target="_blank" data-track="whatsapp" class="btn-wa-pill" style="background:#16a34a;">إرسال الحساب واتساب</a>
+        </div>
       </div>
     </section>
 
-    <section class="grid-4">
-      <div class="mini-card">
-        <div>
-          <h2>ورق الحائط بديل الرخام</h2>
-          <p>صفحة جاهزة لإضافة المحتوى والتصاميم لاحقاً.</p>
-        </div>
-        <a href="wallpaper-marble.html">دخول الصفحة ←</a>
-      </div>
-      <div class="mini-card">
-        <div>
-          <h2>ورق الحائط الفندقي</h2>
-          <p>صفحة جاهزة لإضافة المحتوى والتصاميم لاحقاً.</p>
-        </div>
-        <a href="wallpaper-hotel.html">دخول الصفحة ←</a>
-      </div>
-      <div class="mini-card">
-        <div>
-          <h2>ورق الحائط للأطفال</h2>
-          <p>صفحة جاهزة لإضافة المحتوى والتصاميم لاحقاً.</p>
-        </div>
-        <a href="wallpaper-kids.html">دخول الصفحة ←</a>
-      </div>
-      <div class="mini-card">
-        <div>
-          <h2>الكلادينج</h2>
-          <p>صفحة جاهزة لإضافة المحتوى والتفاصيل لاحقاً.</p>
-        </div>
-        <a href="cladding.html">دخول الصفحة ←</a>
-      </div>
-    </section>
-
-    <section class="box">
+    <section class="section-card">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
-        <h2 style="font-size:1.15rem; font-weight:900;">نماذج بديل الرخام</h2>
-        <a href="gallery.html" class="btn btn-outline">عرض المعرض الكامل</a>
+        <h2>معرض صور بديل الرخام</h2>
+        <a href="gallery.html" style="text-decoration:none; font-weight:800; color:var(--teal-dark);">فتح صفحة المعرض الكاملة ←</a>
       </div>
-      <div class="gallery" id="home-pics"></div>
+      <div class="gallery-grid" id="homeGallery"></div>
     </section>
 
-    <section class="box">
-      <h2 style="font-size:1.05rem; font-weight:900; margin-bottom:10px;">روابط التواصل والمنصات</h2>
-      <div class="actions" style="flex-wrap:wrap;">
-        <a href="https://www.facebook.com/share/1WxCXcTSi8/" target="_blank" onclick="trackLeadEvent('whatsapp', 'social_facebook')" class="btn btn-outline">فيسبوك</a>
-        <a href="https://www.tiktok.com/@madinah9011" target="_blank" onclick="trackLeadEvent('whatsapp', 'social_tiktok')" class="btn btn-outline">تيك توك</a>
-        <a href="https://www.instagram.com/madna031?evlk=d2hiMGNrYm03aHh1" target="_blank" onclick="trackLeadEvent('whatsapp', 'social_instagram')" class="btn btn-outline">إنستجرام</a>
+    <section class="section-card">
+      <h2>أقسام الموقع الأخرى</h2>
+      <div class="pages-grid">
+        <div class="sub-box">
+          <h3>ورق الحائط بديل الرخام</h3>
+          <p>صفحة مخصصة وجاهزة للتعديل وإضافة المحتوى لاحقاً.</p>
+          <a href="wallpaper-marble.html">دخول الصفحة ←</a>
+        </div>
+        <div class="sub-box">
+          <h3>ورق الحائط الفندقي</h3>
+          <p>صفحة مخصصة وجاهزة للتعديل وإضافة المحتوى لاحقاً.</p>
+          <a href="wallpaper-hotel.html">دخول الصفحة ←</a>
+        </div>
+        <div class="sub-box">
+          <h3>ورق الحائط للأطفال</h3>
+          <p>صفحة مخصصة وجاهزة للتعديل وإضافة المحتوى لاحقاً.</p>
+          <a href="wallpaper-kids.html">دخول الصفحة ←</a>
+        </div>
+        <div class="sub-box">
+          <h3>الكلادينج</h3>
+          <p>صفحة مخصصة وجاهزة للتعديل وإضافة المحتوى لاحقاً.</p>
+          <a href="cladding.html">دخول الصفحة ←</a>
+        </div>
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:16px;">
+        <a href="https://www.facebook.com/share/1WxCXcTSi8/" target="_blank" style="text-decoration:none; background:var(--mint-soft); color:var(--ink); padding:7px 14px; border-radius:8px; font-weight:800; font-size:0.85rem;">فيسبوك</a>
+        <a href="https://www.tiktok.com/@madinah9011" target="_blank" style="text-decoration:none; background:var(--mint-soft); color:var(--ink); padding:7px 14px; border-radius:8px; font-weight:800; font-size:0.85rem;">تيك توك</a>
+        <a href="https://www.instagram.com/madna031?evlk=d2hiMGNrYm03aHh1" target="_blank" style="text-decoration:none; background:var(--mint-soft); color:var(--ink); padding:7px 14px; border-radius:8px; font-weight:800; font-size:0.85rem;">إنستجرام</a>
       </div>
     </section>
   </main>
 
-  <div class="fixed-bar">
-    <a href="tel:0530395663" onclick="trackLeadEvent('call', 'sticky_call')" style="background: var(--accent);">اتصال: 0530395663</a>
-    <a href="https://wa.me/966530395663?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%84%D9%84%D8%AF%D9%8A%D9%83%D9%88%D1%81%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%A7%D9%84%D8%B1%D8%AE%D8%A7%D9%85." target="_blank" onclick="trackLeadEvent('whatsapp', 'sticky_whatsapp')" style="background: var(--wa);">واتساب فوري</a>
+  <div class="sticky-cta">
+    <a href="tel:0530395663" data-track="call" style="background: var(--call);">اتصال: 0530395663</a>
+    <a href="https://wa.me/966530395663?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%84%D9%84%D8%AF%D9%8A%D9%83%D9%88%D8%B1%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%A7%D9%84%D8%B1%D8%AE%D8%A7%D9%85." target="_blank" data-track="whatsapp" style="background: var(--wa);">واتساب: 0530395663</a>
   </div>
 
   <script>
-    function resolveImg(el, n) {
+    function smartImg(el, n) {
       const exts = ['jpeg', 'jpg', 'png', 'webp', 'JPEG', 'JPG', 'PNG'];
       const idx = Number(el.dataset.idx || 0);
       if (idx < exts.length) {
         el.dataset.idx = idx + 1;
         el.src = `images/${n}.${exts[idx]}`;
       } else {
-        el.closest('.pic-card').style.display = 'none';
+        el.closest('.g-item').style.display = 'none';
       }
     }
 
-    const box = document.getElementById('home-pics');
+    const gBox = document.getElementById('homeGallery');
     for (let n = 1; n <= 16; n++) {
-      const msg = encodeURIComponent(`السلام عليكم المدينة للديكور، أستفسر عن تصميم بديل الرخام رقم (${n}) بالرياض.`);
-      box.innerHTML += `
-        <div class="pic-card">
-          <img src="images/${n}.jpeg" data-idx="1" onerror="resolveImg(this, ${n})" alt="تصميم ${n}" loading="lazy" />
-          <div class="pic-bar">
-            <span>موديل #${n}</span>
-            <a href="https://wa.me/966530395663?text=${msg}" target="_blank" onclick="trackLeadEvent('whatsapp', 'model_${n}')">واتساب</a>
+      const msg = encodeURIComponent(`السلام عليكم المدينة للديكور، أستفسر عن بديل الرخام تصميم رقم (${n}) بالرياض.`);
+      gBox.innerHTML += `
+        <div class="g-item">
+          <img src="images/${n}.jpeg" data-idx="1" onerror="smartImg(this, ${n})" alt="بديل الرخام ${n}" loading="lazy" />
+          <div class="g-foot">
+            <span>تصميم #${n}</span>
+            <a href="https://wa.me/966530395663?text=${msg}" target="_blank" data-track="whatsapp">واتساب</a>
           </div>
         </div>
       `;
     }
+
+    function updateEst() {
+      const w = parseFloat(document.getElementById('wRange').value) || 4;
+      const sz = document.getElementById('sizeSel').value;
+      const cnt = Math.max(1, Math.ceil(w / 1.22));
+      document.getElementById('wText').textContent = w.toFixed(1) + ' متر';
+      document.getElementById('panelCount').textContent = cnt + (cnt === 1 ? ' لوح' : ' ألواح');
+      document.getElementById('panelDesc').textContent = `مقاس ${sz} • توريد وتركيب بالرياض أو استلام من السلي`;
+      const txt = encodeURIComponent(`السلام عليكم المدينة للديكور، عرض الجدار ${w.toFixed(1)} متر تقريباً، العدد التقديري ${cnt} ألواح (${sz}).`);
+      document.getElementById('waEstLink').href = `https://wa.me/966530395663?text=${txt}`;
+    }
+    updateEst();
+  </script>
+
+  <!-- Google Ads Conversion ONLY on Call or WhatsApp click -->
+  <script>
+    function gtag_report_conversion(url, isWa) {
+      var done = false;
+      var go = function () {
+        if (done) return;
+        done = true;
+        if (typeof url === 'string' && url.length > 0) {
+          if (isWa) {
+            window.open(url, '_blank', 'noopener,noreferrer');
+          } else {
+            window.location.href = url;
+          }
+        }
+      };
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'conversion', {
+          'send_to': 'AW-17608324927',
+          'event_category': isWa ? 'whatsapp_lead' : 'phone_call_lead',
+          'event_label': '0530395663',
+          'event_callback': go
+        });
+        setTimeout(go, 450);
+      } else {
+        go();
+      }
+      return false;
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('a[data-track="call"], a[data-track="whatsapp"]').forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          var kind = a.getAttribute('data-track');
+          var href = a.getAttribute('href') || '';
+          if (kind === 'whatsapp') {
+            e.preventDefault();
+            gtag_report_conversion(href, true);
+          } else if (kind === 'call') {
+            if (typeof window.gtag === 'function') {
+              window.gtag('event', 'conversion', {
+                'send_to': 'AW-17608324927',
+                'event_category': 'phone_call_lead',
+                'event_label': '0530395663'
+              });
+            }
+          }
+        });
+      });
+    });
   </script>
 </body>
 </html>
