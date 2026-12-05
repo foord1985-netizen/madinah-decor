@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>معرض تصاميم بديل الرخام (16 موديل) | المدينة للديكور الرياض</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg-warm: #fff8f2; --peach-top: #f7a46c; --navy: #0c1f3f; --gold: #d49b35; --orange-btn: #eb7a28; --green-wa: #10b981; --border: #f1dccb; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
+    body { background: var(--bg-warm); color: var(--navy); padding-bottom: 76px; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 18px; }
+    header { background: #fff; box-shadow: 0 4px 20px rgba(12,31,63,0.06); position: sticky; top: 0; z-index: 100; }
+    .nav-top { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border); }
+    .brand-box { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); font-weight: 900; }
+    .brand-box img { width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--gold); }
+    .nav-links { display: flex; gap: 6px; overflow-x: auto; padding: 8px 0; }
+    .nav-links a { text-decoration: none; color: var(--navy); font-weight: 700; font-size: 0.88rem; padding: 6px 12px; border-radius: 8px; white-space: nowrap; }
+    .nav-links a.active, .nav-links a:hover { background: var(--navy); color: #fff; }
+    .page-banner { background: linear-gradient(180deg, var(--peach-top), var(--bg-warm)); padding: 36px 0; text-align: center; }
+    .page-banner h1 { font-size: 2rem; font-weight: 900; }
+    .grid-16 { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; padding: 24px 0; }
+    .card { background: #fff; border-radius: 18px; overflow: hidden; border: 1px solid var(--border); box-shadow: 0 8px 20px rgba(0,0,0,0.05); }
+    .card img { width: 100%; height: 240px; object-fit: cover; display: block; background: #f3e8df; }
+    .card-body { padding: 14px; display: flex; justify-content: space-between; align-items: center; }
+    .card-body a { background: var(--orange-btn); color: #fff; text-decoration: none; padding: 7px 14px; border-radius: 8px; font-weight: 800; font-size: 0.85rem; }
+    .sticky-bar { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 2px solid var(--orange-btn); padding: 10px; display: flex; justify-content: center; gap: 12px; }
+    .sticky-bar a { flex: 1; max-width: 240px; text-align: center; padding: 11px; border-radius: 12px; font-weight: 900; text-decoration: none; color: #fff; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="nav-top">
+        <a href="index.html" class="brand-box"><img src="logo.png" alt="المدينة للديكور" /><span>المدينة للديكور</span></a>
+        <a href="tel:0530395663" style="background:var(--orange-btn); color:#fff; padding:8px 14px; border-radius:10px; text-decoration:none; font-weight:800;">0530395663</a>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="gallery.html" class="active">معرض الصور (16 تصميم)</a>
+        <a href="sizes.html">المقاسات والمواصفات</a>
+        <a href="calculator.html">حاسبة الألواح</a>
+        <a href="about.html">مميزاتنا والضمان</a>
+        <a href="contact.html">تواصل والكتالوج</a>
+      </nav>
+    </div>
+  </header>
+  <div class="page-banner">
+    <div class="container">
+      <h1>تشكيلة بديل الرخام PVC الفاخرة (16 تصميماً)</h1>
+      <p>اختر الرقم المناسب لمجلسك أو صالتك واضغط لطلبه مع التوريد والتركيب بالرياض</p>
+    </div>
+  </div>
+  <div class="container">
+    <div class="grid-16" id="full-gallery"></div>
+  </div>
+  <div class="sticky-bar">
+    <a href="tel:0530395663" style="background:var(--navy);">اتصل الآن: 0530395663</a>
+    <a href="https://wa.me/966530395663" target="_blank" style="background:var(--green-wa);">واتساب فوري</a>
+  </div>
+  <script>
+    const el = document.getElementById('full-gallery');
+    for (let i = 1; i <= 16; i++) {
+      const msg = encodeURIComponent(`السلام عليكم المدينة للديكور، أرغب في طلب بديل الرخام تصميم رقم (${i}) بالرياض.`);
+      el.innerHTML += `
+        <div class="card">
+          <img src="images/${i}.jpg" alt="بديل الرخام رقم ${i}" loading="lazy" />
+          <div class="card-body">
+            <strong>تصميم رقم #${i}</strong>
+            <a href="https://wa.me/966530395663?text=${msg}" target="_blank">احجز هذا التصميم</a>
+          </div>
+        </div>
+      `;
+    }
+  </script>
+</body>
+</html>
