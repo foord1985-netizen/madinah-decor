@@ -10,66 +10,69 @@
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-warm: #fff8f2;
-      --peach-top: #f7a46c;
-      --peach-soft: #fbd2b4;
+      --bg-warm: #f8fafc;
+      --top-grad-start: #0c1f3f;
+      --top-grad-mid: #163363;
       --navy: #0c1f3f;
       --gold: #d49b35;
-      --orange-btn: #eb7a28;
-      --orange-hover: #d46617;
+      --gold-light: #f3c669;
+      --orange-btn: #d49b35;
+      --orange-hover: #b88222;
       --green-wa: #10b981;
       --card-white: #ffffff;
       --text-main: #0c1f3f;
-      --text-muted: #526077;
-      --border: #f1dccb;
+      --text-muted: #475569;
+      --border: #e2e8f0;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
     body { background: var(--bg-warm); color: var(--text-main); line-height: 1.7; padding-bottom: 76px; }
     .container { max-width: 1120px; margin: 0 auto; padding: 0 18px; }
 
     /* Header & 6-Page Navigation */
-    header { background: #fff; box-shadow: 0 4px 20px rgba(12, 31, 63, 0.06); position: sticky; top: 0; z-index: 100; }
-    .nav-top { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border); }
-    .brand-box { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); }
-    .brand-box img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold); }
-    .brand-title { font-size: 1.25rem; font-weight: 900; line-height: 1.2; }
-    .brand-title span { display: block; font-size: 0.78rem; color: var(--orange-btn); font-weight: 700; }
+    header { background: #fff; box-shadow: 0 4px 20px rgba(12, 31, 63, 0.08); position: sticky; top: 0; z-index: 100; border-bottom: 2px solid var(--gold); }
+    .nav-top { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border); gap: 10px; }
+    .brand-box { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--navy); }
+    .brand-box img { width: 78px; height: 78px; border-radius: 14px; object-fit: contain; background: #ffffff; padding: 3px; border: 2px solid var(--gold); flex-shrink: 0; }
+    .brand-title { font-size: 1.25rem; font-weight: 900; line-height: 1.25; }
+    .brand-title span { display: block; font-size: 0.82rem; color: #b88222; font-weight: 800; }
 
     .nav-links { display: flex; gap: 6px; overflow-x: auto; padding: 8px 0; scrollbar-width: none; }
     .nav-links a { text-decoration: none; color: var(--navy); font-weight: 700; font-size: 0.88rem; padding: 6px 12px; border-radius: 8px; white-space: nowrap; transition: 0.2s; }
-    .nav-links a:hover, .nav-links a.active { background: var(--navy); color: #fff; }
+    .nav-links a:hover, .nav-links a.active { background: var(--navy); color: var(--gold-light); }
 
-    /* Hero Inspired by Image 2 Palette */
+    /* Hero */
     .hero {
-      background: linear-gradient(180deg, var(--peach-top) 0%, var(--peach-soft) 58%, var(--bg-warm) 100%);
+      background: linear-gradient(160deg, var(--top-grad-start) 0%, var(--top-grad-mid) 62%, var(--bg-warm) 100%);
       padding: 42px 0 36px;
       text-align: center;
+      color: #fff;
     }
-    .hero-badge { display: inline-block; background: var(--navy); color: #fff; padding: 6px 16px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; margin-bottom: 14px; }
-    .hero h1 { font-size: clamp(1.75rem, 3.8vw, 2.65rem); font-weight: 900; color: var(--navy); max-width: 820px; margin: 0 auto 12px; line-height: 1.35; }
-    .hero p { color: #1e293b; font-size: 1.05rem; max-width: 680px; margin: 0 auto 24px; font-weight: 600; }
+    .hero-badge { display: inline-block; background: rgba(212, 155, 53, 0.18); border: 1px solid var(--gold); color: var(--gold-light); padding: 6px 16px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; margin-bottom: 14px; }
+    .hero h1 { font-size: clamp(1.75rem, 3.8vw, 2.65rem); font-weight: 900; color: #fff; max-width: 820px; margin: 0 auto 12px; line-height: 1.35; }
+    .hero p { color: #e2e8f0; font-size: 1.05rem; max-width: 680px; margin: 0 auto 24px; font-weight: 600; }
 
-    /* Floating White Card like Image 2 */
+    /* Floating White Card */
     .floating-panel {
       background: #fff;
+      color: var(--navy);
       border-radius: 24px;
       padding: 28px 24px;
       max-width: 860px;
       margin: 0 auto;
-      box-shadow: 0 20px 45px rgba(12, 31, 63, 0.12);
-      border: 1px solid rgba(255,255,255,0.8);
+      box-shadow: 0 20px 45px rgba(12, 31, 63, 0.16);
+      border: 1px solid var(--border);
       text-align: right;
     }
     .panel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 20px; }
-    .metric-card { background: #fffaf5; border: 1px solid var(--border); border-radius: 16px; padding: 16px; }
+    .metric-card { background: #f8fafc; border: 1px solid var(--border); border-radius: 16px; padding: 16px; }
     .metric-card small { color: var(--text-muted); font-weight: 700; display: block; }
     .metric-card strong { font-size: 1.35rem; font-weight: 900; color: var(--navy); }
-    .progress-bar { height: 10px; background: #fde6d4; border-radius: 99px; overflow: hidden; margin-top: 8px; }
-    .progress-fill { height: 100%; width: 85%; background: linear-gradient(90deg, var(--orange-btn), var(--gold)); border-radius: 99px; }
+    .progress-bar { height: 10px; background: #e2e8f0; border-radius: 99px; overflow: hidden; margin-top: 8px; }
+    .progress-fill { height: 100%; width: 85%; background: linear-gradient(90deg, var(--navy), var(--gold)); border-radius: 99px; }
 
     .cta-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-    .btn-orange { background: var(--orange-btn); color: #fff; text-decoration: none; padding: 13px 26px; border-radius: 12px; font-weight: 800; font-size: 1rem; display: inline-flex; align-items: center; gap: 8px; border: none; cursor: pointer; transition: 0.2s; }
-    .btn-orange:hover { background: var(--orange-hover); }
+    .btn-orange { background: var(--gold); color: var(--navy); text-decoration: none; padding: 13px 26px; border-radius: 12px; font-weight: 900; font-size: 1rem; display: inline-flex; align-items: center; gap: 8px; border: none; cursor: pointer; transition: 0.2s; }
+    .btn-orange:hover { background: var(--gold-light); }
     .btn-navy { background: var(--navy); color: #fff; text-decoration: none; padding: 13px 26px; border-radius: 12px; font-weight: 800; font-size: 1rem; display: inline-flex; align-items: center; gap: 8px; }
 
     section { padding: 48px 0; }
@@ -80,19 +83,19 @@
     /* Gallery Preview */
     .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
     .art-card { background: #fff; border-radius: 18px; overflow: hidden; box-shadow: 0 8px 22px rgba(12, 31, 63, 0.06); border: 1px solid var(--border); }
-    .art-card img { width: 100%; height: 220px; object-fit: cover; display: block; background: #f3e8df; }
-    .art-info { padding: 14px; display: flex; justify-content: space-between; align-items: center; }
-    .art-info span { font-weight: 800; font-size: 0.92rem; }
-    .art-info a { background: var(--orange-btn); color: #fff; text-decoration: none; padding: 6px 12px; border-radius: 8px; font-size: 0.82rem; font-weight: 700; }
+    .art-card img { width: 100%; height: 220px; object-fit: cover; display: block; background: #e2e8f0; }
+    .art-info { padding: 14px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .art-info span { font-weight: 800; font-size: 0.92rem; color: var(--navy); }
+    .art-info a { background: var(--navy); color: var(--gold-light); text-decoration: none; padding: 6px 12px; border-radius: 8px; font-size: 0.82rem; font-weight: 800; white-space: nowrap; }
 
     /* Social & Drive Bar */
     .social-box { background: #fff; border-radius: 20px; padding: 26px; text-align: center; border: 1px solid var(--border); margin-top: 20px; }
     .social-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 14px; }
-    .social-links a { background: var(--bg-warm); border: 1px solid var(--border); color: var(--navy); padding: 9px 18px; border-radius: 10px; text-decoration: none; font-weight: 800; font-size: 0.9rem; }
+    .social-links a { background: #f8fafc; border: 1px solid var(--border); color: var(--navy); padding: 9px 18px; border-radius: 10px; text-decoration: none; font-weight: 800; font-size: 0.9rem; }
     .social-links a:hover { background: var(--navy); color: #fff; }
 
     /* Sticky Bottom Bar */
-    .sticky-bar { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 2px solid var(--orange-btn); padding: 10px 14px; display: flex; justify-content: center; gap: 12px; z-index: 999; }
+    .sticky-bar { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 2px solid var(--gold); padding: 10px 14px; display: flex; justify-content: center; gap: 12px; z-index: 999; }
     .sticky-bar a { flex: 1; max-width: 240px; text-align: center; padding: 11px; border-radius: 12px; font-weight: 900; text-decoration: none; color: #fff; }
     .s-call { background: var(--navy); }
     .s-wa { background: var(--green-wa); }
@@ -148,7 +151,7 @@
         <div class="cta-row">
           <a href="tel:0530395663" class="btn-orange">اتصال مباشر: 0530395663</a>
           <a href="https://drive.google.com/file/d/1-dUw7Y8NqF0--g9lWHGGtZS7a6_joff-/view?usp=drivesdk" target="_blank" class="btn-navy">فتح الكتالوج الكامل (PDF)</a>
-          <a href="calculator.html" class="btn-navy" style="background:#eb7a28;">احسب عدد الألواح لجدارك</a>
+          <a href="calculator.html" class="btn-navy" style="background:#163363;">احسب عدد الألواح لجدارك</a>
         </div>
       </div>
     </div>
@@ -196,7 +199,7 @@
       const msg = encodeURIComponent(`السلام عليكم المدينة للديكور، أعجبني تصميم بديل الرخام رقم (${i}) وأرغب في معرفة السعر والتركيب في الرياض.`);
       homeGallery.innerHTML += `
         <div class="art-card">
-          <img src="images/${i}.jpg" alt="بديل الرخام تصميم ${i}" loading="lazy" />
+          <img src="images/${i}.jpeg" alt="بديل الرخام تصميم ${i}" loading="lazy" />
           <div class="art-info">
             <span>تصميم ملكي #${i}</span>
             <a href="https://wa.me/966530395663?text=${msg}" target="_blank">اطلب هذا الشكل</a>
