@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>المدينة للديكورات والمقاولات بالرياض — تركيب ورق حائط وبديل الرخام والباركيه والبويات والجبس بورد</title>
+  <title>المدينة للديكورات والمقاولات بالرياض — تشطيبات فاخرة وبديل الرخام والباركيه</title>
   <meta name="description" content="المدينة للديكورات والمقاولات بالرياض: تركيب ورق الحائط، التكسيات المقاومة للرطوبة، بديل الرخام PVC، أرضيات الباركيه، أعمال البويات والجبس بورد. تواصل: 0530395663." />
 
   <!-- Google Tag (AW-17608324927) -->
@@ -15,107 +15,218 @@
     gtag('config', 'AW-17608324927');
   </script>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --mint-bg: #a7d7c5;
-      --mint-soft: #d5ede3;
-      --teal-dark: #0f5c4c;
+      --navy: #0c192c;
+      --navy-2: #162946;
+      --gold: #c99a3c;
+      --gold-light: #e7c675;
+      --ivory: #f6f4ef;
       --card: #ffffff;
-      --ink: #0f2924;
-      --muted: #47625c;
-      --line: #cce3da;
-      --wa: #128c56;
+      --ink: #121b29;
+      --muted: #566375;
+      --line: #e4decb;
+      --wa: #137a4e;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
     html { scroll-behavior: smooth; }
-    body { background: var(--mint-soft); color: var(--ink); line-height: 1.7; padding-bottom: 78px; }
-    .wrap { max-width: 1060px; margin: 0 auto; padding: 0 16px; }
+    body { background: var(--ivory); color: var(--ink); line-height: 1.75; padding-bottom: 84px; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 18px; }
 
-    header { background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 50; box-shadow: 0 2px 10px rgba(15,41,36,0.06); }
-    .top-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 0; }
-    .brand { font-size: 1.15rem; font-weight: 900; color: var(--teal-dark); text-decoration: none; }
-    .nav-links { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 10px; scrollbar-width: none; }
-    .nav-links a { text-decoration: none; font-size: 0.84rem; font-weight: 800; color: var(--ink); background: var(--mint-soft); padding: 6px 12px; border-radius: 999px; white-space: nowrap; }
-    .nav-links a.active, .nav-links a:hover { background: var(--teal-dark); color: #fff; }
+    /* Header */
+    header {
+      background: rgba(12, 25, 44, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--gold);
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.16);
+    }
+    .top-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; }
+    .brand { display: flex; flex-direction: column; text-decoration: none; }
+    .brand strong { font-size: 1.18rem; font-weight: 900; color: #fff; letter-spacing: 0.2px; }
+    .brand span { font-size: 0.72rem; font-weight: 700; color: var(--gold-light); }
+    .header-actions { display: flex; gap: 8px; flex-wrap: wrap; }
 
-    .hero { background: linear-gradient(180deg, var(--mint-bg) 0%, var(--mint-soft) 100%); padding: 26px 0 10px; }
-    .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; margin-top: 16px; }
-    h1 { font-size: clamp(1.45rem, 3.2vw, 2.15rem); font-weight: 900; margin-bottom: 10px; color: var(--ink); }
-    h2 { font-size: 1.28rem; font-weight: 900; margin: 16px 0 8px; color: var(--teal-dark); }
-    h2:first-child { margin-top: 0; }
-    h3 { font-size: 1.05rem; font-weight: 900; margin: 14px 0 6px; color: var(--ink); }
-    p { margin-bottom: 10px; font-size: 0.96rem; }
+    .nav-wrap { border-top: 1px solid rgba(255,255,255,0.08); }
+    .nav-links { display: flex; gap: 8px; overflow-x: auto; padding: 9px 0; scrollbar-width: none; }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a {
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #dce3ed;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(201,154,60,0.22);
+      padding: 6px 14px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: 0.2s ease;
+    }
+    .nav-links a.active, .nav-links a:hover { background: var(--gold); color: var(--navy); border-color: var(--gold); }
+
+    /* Hero */
+    .hero {
+      background:
+        radial-gradient(circle at 85% 20%, rgba(201,154,60,0.22), transparent 45%),
+        linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
+      color: #fff;
+      padding: 46px 0 38px;
+      border-bottom: 3px solid var(--gold);
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(201,154,60,0.16);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .hero h1 { font-size: clamp(1.65rem, 3.8vw, 2.55rem); font-weight: 900; line-height: 1.3; margin-bottom: 12px; color: #fff; }
+    .hero p { color: #dbe3ee; font-size: 1rem; max-width: 780px; margin-bottom: 20px; }
+    .hero-features { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; }
+    .hero-pill {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.16);
+      color: #f8fafc;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 6px 13px;
+      border-radius: 10px;
+    }
+
+    /* Cards & Typography */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 26px;
+      margin-top: 22px;
+      box-shadow: 0 10px 30px rgba(12,25,44,0.06);
+    }
+    .sec-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid #efe9d8; }
+    h2 { font-size: 1.38rem; font-weight: 900; color: var(--navy); position: relative; }
+    h2::after { content: ''; display: block; width: 46px; height: 3px; background: var(--gold); border-radius: 99px; margin-top: 6px; }
+    h3 { font-size: 1.08rem; font-weight: 900; margin: 16px 0 6px; color: var(--navy-2); }
+    p { margin-bottom: 11px; font-size: 0.96rem; color: #2b3648; }
     ul { padding-right: 20px; margin-bottom: 12px; }
-    li { margin-bottom: 6px; }
+    li { margin-bottom: 6px; color: #2b3648; }
 
+    /* Buttons */
     .btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
-    .btn-wa { background: var(--wa); color: #fff; text-decoration: none; font-weight: 900; padding: 10px 20px; border-radius: 999px; display: inline-flex; align-items: center; gap: 6px; }
-    .btn-call { background: var(--teal-dark); color: #fff; text-decoration: none; font-weight: 900; padding: 10px 20px; border-radius: 999px; display: inline-flex; align-items: center; gap: 6px; }
-    .btn-light { background: var(--card); color: var(--ink); border: 1px solid var(--line); text-decoration: none; font-weight: 800; padding: 10px 18px; border-radius: 999px; display: inline-flex; align-items: center; }
+    .btn-wa { background: var(--wa); color: #fff; text-decoration: none; font-weight: 900; padding: 10px 20px; border-radius: 12px; display: inline-flex; align-items: center; gap: 6px; transition: 0.2s; }
+    .btn-wa:hover { filter: brightness(1.07); }
+    .btn-call { background: var(--gold); color: var(--navy); text-decoration: none; font-weight: 900; padding: 10px 20px; border-radius: 12px; display: inline-flex; align-items: center; gap: 6px; transition: 0.2s; }
+    .btn-call:hover { background: var(--gold-light); }
+    .btn-light { background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.25); text-decoration: none; font-weight: 800; padding: 10px 18px; border-radius: 12px; display: inline-flex; align-items: center; }
+    .card .btn-light { background: var(--ivory); color: var(--navy); border: 1px solid var(--line); }
 
     /* Services Grid */
-    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; margin-top: 14px; }
-    .service-card { background: #f7fcfa; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; scroll-margin-top: 120px; }
-    .service-img-wrap { width: 100%; height: 210px; background: #e8f5ef; overflow: hidden; }
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-top: 16px; }
+    .service-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      scroll-margin-top: 130px;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .service-card:hover { transform: translateY(-4px); box-shadow: 0 16px 32px rgba(12,25,44,0.11); border-color: var(--gold); }
+    .service-img-wrap { width: 100%; height: 225px; background: #0f1d33; overflow: hidden; position: relative; }
     .service-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .service-body { padding: 14px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
-    .service-title { font-size: 1.08rem; font-weight: 900; color: var(--teal-dark); margin-bottom: 6px; }
-    .service-desc { font-size: 0.9rem; color: var(--muted); margin-bottom: 12px; }
-    .service-actions { display: flex; gap: 8px; flex-wrap: wrap; }
-    .service-actions a { flex: 1; text-align: center; text-decoration: none; font-size: 0.85rem; font-weight: 800; padding: 8px 10px; border-radius: 999px; }
+    .service-body { padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+    .service-num { display: inline-block; font-size: 0.75rem; font-weight: 900; color: var(--gold); background: var(--navy); padding: 2px 10px; border-radius: 999px; margin-bottom: 8px; }
+    .service-title { font-size: 1.12rem; font-weight: 900; color: var(--navy); margin-bottom: 6px; }
+    .service-desc { font-size: 0.9rem; color: var(--muted); margin-bottom: 14px; }
+    .service-actions { display: flex; gap: 8px; }
+    .service-actions a { flex: 1; text-align: center; text-decoration: none; font-size: 0.86rem; font-weight: 900; padding: 9px 10px; border-radius: 10px; }
     .service-actions .s-wa { background: var(--wa); color: #fff; }
-    .service-actions .s-call { background: var(--teal-dark); color: #fff; }
+    .service-actions .s-call { background: var(--navy); color: var(--gold-light); border: 1px solid rgba(201,154,60,0.4); }
 
-    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-top: 12px; }
-    .mini { background: #f7fcfa; border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
-    .mini strong { display: block; font-size: 0.98rem; margin-bottom: 4px; }
-    .mini span { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 8px; }
-    .mini a { text-decoration: none; font-weight: 800; color: var(--teal-dark); font-size: 0.86rem; }
+    /* Gallery */
+    .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; margin-top: 14px; }
+    .pic { background: #fff; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; transition: 0.2s; }
+    .pic:hover { border-color: var(--gold); transform: translateY(-2px); }
+    .pic img { width: 100%; height: 185px; object-fit: cover; display: block; background: #ece8dc; }
+    .pic-bar { padding: 10px 12px; display: flex; justify-content: space-between; align-items: center; background: #fcfbf7; }
+    .pic-bar span { font-size: 0.84rem; font-weight: 800; color: var(--navy); }
+    .pic-bar a { background: var(--navy); color: var(--gold-light); text-decoration: none; font-size: 0.78rem; font-weight: 800; padding: 4px 11px; border-radius: 999px; }
 
-    .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin-top: 12px; }
-    .pic { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
-    .pic img { width: 100%; height: 180px; object-fit: cover; display: block; background: #e8f5ef; }
-    .pic-bar { padding: 9px 10px; display: flex; justify-content: space-between; align-items: center; }
-    .pic-bar span { font-size: 0.84rem; font-weight: 800; }
-    .pic-bar a { background: var(--wa); color: #fff; text-decoration: none; font-size: 0.78rem; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+    /* SEO Article highlight */
+    .seo-box { border-right: 4px solid var(--gold); padding-right: 16px; }
+    .contact-strip { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+    .contact-chip { text-decoration: none; background: var(--navy); color: #fff; font-weight: 800; font-size: 0.9rem; padding: 9px 18px; border-radius: 12px; border: 1px solid rgba(201,154,60,0.45); }
+    .contact-chip:hover { background: var(--gold); color: var(--navy); }
 
-    .sticky { position: fixed; bottom: 0; left: 0; right: 0; background: var(--card); border-top: 1px solid var(--line); padding: 10px 14px; display: flex; gap: 10px; justify-content: center; z-index: 90; box-shadow: 0 -2px 12px rgba(15,41,36,0.08); }
-    .sticky a { flex: 1; max-width: 240px; text-align: center; text-decoration: none; color: #fff; font-weight: 900; padding: 10px; border-radius: 999px; }
+    /* Sticky Bar */
+    .sticky {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(12,25,44,0.97);
+      border-top: 2px solid var(--gold);
+      padding: 10px 14px;
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      z-index: 90;
+      box-shadow: 0 -6px 20px rgba(0,0,0,0.2);
+    }
+    .sticky a { flex: 1; max-width: 260px; text-align: center; text-decoration: none; font-weight: 900; padding: 11px; border-radius: 12px; font-size: 0.92rem; }
   </style>
 </head>
 <body>
   <header>
     <div class="wrap">
       <div class="top-bar">
-        <a href="#top" class="brand">المدينة للديكورات والمقاولات — الرياض</a>
-        <div style="display:flex; gap:8px;">
+        <a href="#top" class="brand">
+          <strong>المدينة للديكورات والمقاولات</strong>
+          <span>الرياض • تشطيبات فاخرة وبديل الرخام</span>
+        </a>
+        <div class="header-actions">
           <a href="tel:0530395663" data-track="call" class="btn-call" style="padding:7px 15px; font-size:0.86rem;">📞 اتصال: 0530395663</a>
           <a href="https://wa.me/966530395663" target="_blank" data-track="whatsapp" class="btn-wa" style="padding:7px 15px; font-size:0.86rem;">💬 واتساب</a>
         </div>
       </div>
-      <nav class="nav-links">
-        <a href="#service-wallpaper" class="active">تركيب ورق الحائط</a>
-        <a href="#services">الخدمات والتركيب</a>
-        <a href="#gallery-section">معرض الصور</a>
-        <a href="#old-article">دليل بديل الرخام</a>
-        <a href="#contact-section">تواصل معنا</a>
-      </nav>
+      <div class="nav-wrap">
+        <nav class="nav-links">
+          <a href="#service-wallpaper" class="active">تركيب ورق الحائط</a>
+          <a href="#services">الخدمات والتركيب</a>
+          <a href="#gallery-section">معرض الصور</a>
+          <a href="#old-article">دليل بديل الرخام</a>
+          <a href="#contact-section">تواصل معنا</a>
+        </nav>
+      </div>
     </div>
   </header>
 
   <section class="hero" id="top">
     <div class="wrap">
-      <div class="card" style="margin-top:0;">
-        <h1>المدينة للديكورات والمقاولات بالرياض — جميع خدمات التركيب والتشطيب في مكان واحد</h1>
-        <p>نوفر لك تنفيذ احترافي وسريع في جميع أحياء الرياض: <strong>تركيب ورق الحائط</strong>، <strong>التكسيات للحماية من الرطوبة</strong>، <strong>بديل الرخام PVC</strong>، <strong>أرضيات الباركيه</strong>، <strong>أعمال البويات</strong>، و<strong>أعمال الجبس بورد</strong> بجودة عالية وأسعار منافسة.</p>
-        <div class="btns">
-          <a href="https://wa.me/966530395663?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%84%D9%84%D8%AF%D9%8A%D9%83%D9%88%D8%B1%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D8%A8%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6." target="_blank" data-track="whatsapp" class="btn-wa">💬 تواصل واتساب: 0530395663</a>
-          <a href="tel:0530395663" data-track="call" class="btn-call">📞 اتصال: 0530395663</a>
-          <a href="https://drive.google.com/file/d/1-dUw7Y8NqF0--g9lWHGGtZS7a6_joff-/view?usp=drivesdk" target="_blank" class="btn-light">الكتالوج PDF</a>
-          <a href="#gallery-section" class="btn-light">معرض الصور</a>
-        </div>
+      <div class="hero-badge">✦ المدينة للديكورات والمقاولات — الرياض</div>
+      <h1>فخامة التشطيب تبدأ من التفاصيل المتقنة</h1>
+      <p>ننفذ مشاريع الديكور والتشطيب المتكاملة للفلل والشقق والمجالس والمكاتب في الرياض: تركيب ورق الحائط، التكسيات المقاومة للرطوبة، بديل الرخام PVC، أرضيات الباركيه، أعمال البويات، والجبس بورد.</p>
+      <div class="hero-features">
+        <div class="hero-pill">✓ ضمان بديل الرخام حتى 20 سنة</div>
+        <div class="hero-pill">✓ مقاسات 122×244 و 122×290 سم</div>
+        <div class="hero-pill">✓ تنفيذ نظيف وسريع بالرياض</div>
+      </div>
+      <div class="btns">
+        <a href="https://wa.me/966530395663?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%84%D9%84%D8%AF%D9%8A%D9%83%D9%88%D8%B1%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D8%A8%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6." target="_blank" data-track="whatsapp" class="btn-wa">💬 واتساب: 0530395663</a>
+        <a href="tel:0530395663" data-track="call" class="btn-call">📞 اتصال مباشر: 0530395663</a>
+        <a href="https://drive.google.com/file/d/1-dUw7Y8NqF0--g9lWHGGtZS7a6_joff-/view?usp=drivesdk" target="_blank" class="btn-light">الكتالوج PDF</a>
+        <a href="#gallery-section" class="btn-light">معرض الصور</a>
       </div>
     </div>
   </section>
@@ -123,18 +234,20 @@
   <main class="wrap">
     <!-- أولاً: قسم الخدمات والتركيب -->
     <section class="card" id="services">
-      <h2>خدمات التركيب والديكورات والمقاولات بالرياض</h2>
-      <p>اختر الخدمة المطلوبة وتواصل معنا مباشرة عبر الواتساب أو الاتصال لتحديد الموعد والمعاينة.</p>
+      <div class="sec-head">
+        <h2>خدمات التركيب والديكورات والمقاولات</h2>
+        <span style="color:var(--muted); font-size:0.88rem; font-weight:700;">تواصل فوري لتحديد الموعد والمعاينة</span>
+      </div>
 
       <div class="services-grid">
-        <!-- 1: تركيب ورق الحائط -->
         <div class="service-card" id="service-wallpaper">
           <div class="service-img-wrap">
-            <img src="images/service-wallpaper.jpg" data-base="images/service-wallpaper" data-idx="0" onerror="smartServiceImg(this)" alt="تركيب ورق الحائط بالرياض" loading="lazy" />
+            <img src="images/service-wallpaper.jpg" data-slug="service-wallpaper" data-idx="0" onerror="smartServiceImg(this)" alt="تركيب ورق الحائط بالرياض" loading="lazy" />
           </div>
           <div class="service-body">
             <div>
-              <div class="service-title">1- تركيب ورق الحائط</div>
+              <span class="service-num">الخدمة 01</span>
+              <div class="service-title">تركيب ورق الحائط</div>
               <div class="service-desc">تركيب دقيق لجميع أنواع ورق الجدران (الفندقي، ثلاثي الأبعاد، المودرن والأطفال) مع معالجة الفواصل وإظهار النقشة بشكل متناسق.</div>
             </div>
             <div class="service-actions">
@@ -144,14 +257,14 @@
           </div>
         </div>
 
-        <!-- 2: تركيب التكسيات للحماية من الرطوبة -->
         <div class="service-card">
           <div class="service-img-wrap">
-            <img src="images/service-cladding.jpg" data-base="images/service-cladding" data-idx="0" onerror="smartServiceImg(this)" alt="تركيب التكسيات للحماية من الرطوبة بالرياض" loading="lazy" />
+            <img src="images/service-cladding.jpg" data-slug="service-cladding" data-idx="0" onerror="smartServiceImg(this)" alt="تركيب التكسيات للحماية من الرطوبة بالرياض" loading="lazy" />
           </div>
           <div class="service-body">
             <div>
-              <div class="service-title">2- تركيب التكسيات للحماية من الرطوبة</div>
+              <span class="service-num">الخدمة 02</span>
+              <div class="service-title">تركيب التكسيات للحماية من الرطوبة</div>
               <div class="service-desc">تركيب تكسيات الجدران المقاومة للرطوبة والماء لتغطية الجدران المتضررة وإعطائها مظهراً عصرياً أنيقاً يدوم طويلاً.</div>
             </div>
             <div class="service-actions">
@@ -161,14 +274,14 @@
           </div>
         </div>
 
-        <!-- 3: تركيب بديل الرخام -->
         <div class="service-card">
           <div class="service-img-wrap">
-            <img src="images/service-marble.jpg" data-base="images/service-marble" data-idx="0" onerror="smartServiceImg(this)" alt="تركيب بديل الرخام PVC بالرياض" loading="lazy" />
+            <img src="images/service-marble.jpg" data-slug="service-marble" data-idx="0" onerror="smartServiceImg(this)" alt="تركيب بديل الرخام PVC بالرياض" loading="lazy" />
           </div>
           <div class="service-body">
             <div>
-              <div class="service-title">3- تركيب بديل الرخام</div>
+              <span class="service-num">الخدمة 03</span>
+              <div class="service-title">تركيب بديل الرخام</div>
               <div class="service-desc">توريد وتركيب ألواح بديل الرخام PVC بمقاسات 122×244 سم و122×290 سم للمجالس وخلفيات التلفزيون والمداخل بدون تكسير.</div>
             </div>
             <div class="service-actions">
@@ -178,14 +291,14 @@
           </div>
         </div>
 
-        <!-- 4: تركيب أرضيات الباركيه -->
         <div class="service-card">
           <div class="service-img-wrap">
-            <img src="images/service-parquet.jpg" data-base="images/service-parquet" data-idx="0" onerror="smartServiceImg(this)" alt="تركيب أرضيات الباركيه بالرياض" loading="lazy" />
+            <img src="images/service-parquet.jpg" data-slug="service-parquet" data-idx="0" onerror="smartServiceImg(this)" alt="تركيب أرضيات الباركيه بالرياض" loading="lazy" />
           </div>
           <div class="service-body">
             <div>
-              <div class="service-title">4- تركيب أرضيات الباركيه</div>
+              <span class="service-num">الخدمة 04</span>
+              <div class="service-title">تركيب أرضيات الباركيه</div>
               <div class="service-desc">تركيب احترافي لأرضيات الباركيه مع العازل والنعلات بدقة عالية في التقفيل لمنح الغرف والمكاتب فخامة ودفئاً.</div>
             </div>
             <div class="service-actions">
@@ -195,14 +308,14 @@
           </div>
         </div>
 
-        <!-- 5: أعمال البويات -->
         <div class="service-card">
           <div class="service-img-wrap">
-            <img src="images/service-painting.jpg" data-base="images/service-painting" data-idx="0" onerror="smartServiceImg(this)" alt="أعمال البويات والدهانات بالرياض" loading="lazy" />
+            <img src="images/service-painting.jpg" data-slug="service-painting" data-idx="0" onerror="smartServiceImg(this)" alt="أعمال البويات والدهانات بالرياض" loading="lazy" />
           </div>
           <div class="service-body">
             <div>
-              <div class="service-title">5- أعمال البويات</div>
+              <span class="service-num">الخدمة 05</span>
+              <div class="service-title">أعمال البويات</div>
               <div class="service-desc">تنفيذ جميع أعمال الدهانات والبويات الداخلية والخارجية مع التأسيس والمعجون والصنفرة لتشطيب ناعم ومتقن.</div>
             </div>
             <div class="service-actions">
@@ -212,14 +325,14 @@
           </div>
         </div>
 
-        <!-- 6: أعمال الجبس بورد -->
         <div class="service-card">
           <div class="service-img-wrap">
-            <img src="images/service-gypsum.jpg" data-base="images/service-gypsum" data-idx="0" onerror="smartServiceImg(this)" alt="أعمال الجبس بورد بالرياض" loading="lazy" />
+            <img src="images/service-gypsum.jpg" data-slug="service-gypsum" data-idx="0" onerror="smartServiceImg(this)" alt="أعمال الجبس بورد بالرياض" loading="lazy" />
           </div>
           <div class="service-body">
             <div>
-              <div class="service-title">6- أعمال الجبس بورد</div>
+              <span class="service-num">الخدمة 06</span>
+              <div class="service-title">أعمال الجبس بورد</div>
               <div class="service-desc">تصميم وتنفيذ أسقف الجبس بورد المستعارة، بيوت النور، القواطع، ومكتبات التلفزيون بتشطيب نظيف ومتين.</div>
             </div>
             <div class="service-actions">
@@ -231,18 +344,21 @@
       </div>
     </section>
 
-    <!-- ثانياً: معرض الصور القديم (كما هو دون حذف) -->
+    <!-- ثانياً: معرض الصور القديم -->
     <section class="card" id="gallery-section">
-      <h2>نماذج بديل الرخام (معرض الصور)</h2>
+      <div class="sec-head">
+        <h2>نماذج بديل الرخام (معرض الصور)</h2>
+        <span style="color:var(--muted); font-size:0.88rem; font-weight:700;">اطلب أي تصميم مباشرة عبر الواتساب</span>
+      </div>
       <div class="gallery" id="homeGallery"></div>
     </section>
 
-    <!-- ثالثاً: المقال القديم (كما هو دون حذف) -->
+    <!-- ثالثاً: المقال القديم -->
     <article class="card" id="old-article">
       <h2>دليل بديل الرخام PVC بالرياض: المزايا والمقاسات والأسئلة الشائعة</h2>
       <p>يُعد <strong>بديل الرخام PVC</strong> من أبرز خيارات ديكور الجدران في الرياض لمن يبحث عن مظهر فخم يشبه الرخام الطبيعي بعروق ليزرية واضحة، مع تركيب سريع بدون تكسير وتكلفة عملية للفلل والشقق والمجالس والمكاتب.</p>
 
-      <h2>مميزات بديل الرخام في الرياض</h2>
+      <h3>مميزات بديل الرخام في الرياض</h3>
       <ul>
         <li><strong>ضمان حتى 20 سنة:</strong> ثبات لون ولمعان وجودة عملية للاستخدام اليومي.</li>
         <li><strong>المقاسات المتوفرة:</strong> مقاس <strong>122×244 سم</strong> ومقاس <strong>122×290 سم</strong> للأسقف المرتفعة.</li>
@@ -250,7 +366,7 @@
         <li><strong>مقاوم للماء والرطوبة:</strong> سهل التنظيف ومناسب للمساحات الداخلية المتنوعة.</li>
       </ul>
 
-      <h2>الأسئلة الشائعة حول بديل الرخام</h2>
+      <h3>الأسئلة الشائعة حول بديل الرخام</h3>
       <p><strong>س: ما هي مقاسات ألواح بديل الرخام المتوفرة؟</strong><br />ج: تتوفر بمقاسي 122×244 سم و 122×290 سم لتناسب مختلف ارتفاعات الجدران.</p>
       <p><strong>س: هل يتوفر تركيب في الرياض أو الاستلام من السلي؟</strong><br />ج: نعم، نوفر التوريد والتركيب في الرياض كما يتوفر الاستلام المباشر من السلي حسب التنسيق.</p>
       <p><strong>س: كم مدة الضمان؟</strong><br />ج: يصل الضمان إلى 20 سنة على ثبات اللون واللمعان.</p>
@@ -258,55 +374,66 @@
 
     <!-- رابعاً: مقال فريد للأرشفة والسيو -->
     <article class="card" id="seo-article">
-      <h2>المدينة للديكورات والمقاولات بالرياض: دليلك الشامل لتشطيب وتجديد الجدران والأرضيات والأسقف</h2>
-      <p>إذا كنت تخطط لتجديد منزلك أو فيلتك أو مكتبك في الرياض، فإن التعامل مع جهة واحدة تجمع بين <strong>أعمال الديكور الداخلي والمقاولات والتشطيبات</strong> يوفر عليك الكثير من الوقت والتكلفة ويضمن تناسق الألوان والخامات في كل غرفة. في <strong>المدينة للديكورات والمقاولات</strong> ننفذ باقة متكاملة من الحلول العصرية بدون تعقيد أو هدر للوقت.</p>
+      <div class="seo-box">
+        <h2>المدينة للديكورات والمقاولات بالرياض: دليلك الشامل لتشطيب وتجديد الجدران والأرضيات والأسقف</h2>
+        <p>إذا كنت تخطط لتجديد منزلك أو فيلتك أو مكتبك في الرياض، فإن التعامل مع جهة واحدة تجمع بين <strong>أعمال الديكور الداخلي والمقاولات والتشطيبات</strong> يوفر عليك الكثير من الوقت والتكلفة ويضمن تناسق الألوان والخامات في كل غرفة. في <strong>المدينة للديكورات والمقاولات</strong> ننفذ باقة متكاملة من الحلول العصرية بدون تعقيد أو هدر للوقت.</p>
 
-      <h3>متى تختار تركيب ورق الحائط أو بديل الرخام أو التكسيات؟</h3>
-      <ul>
-        <li><strong>تركيب ورق الحائط:</strong> خيار مثالي لإضافة لمسة دافئة وملمس أنيق في غرف النوم والمجالس وغرف الأطفال، بتصاميم فندقية ومودرن سهلة التجديد.</li>
-        <li><strong>تركيب التكسيات للحماية من الرطوبة:</strong> الحل العملي والأقوى للجدران التي تعاني من تقشّر البوية أو آثار الرطوبة، حيث تمنحك عزلاً شكلياً متيناً وسهل التنظيف.</li>
-        <li><strong>تركيب بديل الرخام PVC:</strong> يناسب المداخل وخلفيات التلفزيون والمجالس التي تحتاج إلى مظهر فاخر سريع التنفيذ بدون تكسير أو غبار الرخام الطبيعي.</li>
-      </ul>
+        <h3>متى تختار تركيب ورق الحائط أو بديل الرخام أو التكسيات؟</h3>
+        <ul>
+          <li><strong>تركيب ورق الحائط:</strong> خيار مثالي لإضافة لمسة دافئة وملمس أنيق في غرف النوم والمجالس وغرف الأطفال، بتصاميم فندقية ومودرن سهلة التجديد.</li>
+          <li><strong>تركيب التكسيات للحماية من الرطوبة:</strong> الحل العملي والأقوى للجدران التي تعاني من تقشّر البوية أو آثار الرطوبة، حيث تمنحك عزلاً شكلياً متيناً وسهل التنظيف.</li>
+          <li><strong>تركيب بديل الرخام PVC:</strong> يناسب المداخل وخلفيات التلفزيون والمجالس التي تحتاج إلى مظهر فاخر سريع التنفيذ بدون تكسير أو غبار الرخام الطبيعي.</li>
+        </ul>
 
-      <h3>أهمية تكامل أعمال الباركيه والبويات والجبس بورد</h3>
-      <p>تبدأ فخامة المكان من تناسق الخطوط الثلاثة: السقف والجدار والأرضية. عند تنفيذ <strong>أعمال الجبس بورد</strong> لتوزيع الإضاءة المخفية وبيوت النور، ثم تجهيز الجدران بأجود <strong>أعمال البويات</strong>، وختاماً <strong>تركيب أرضيات الباركيه</strong> مع العوازل والنعلات المتناسقة، تحصل على نتيجة متكاملة ترفع من قيمة العقار وجماليته.</p>
+        <h3>أهمية تكامل أعمال الباركيه والبويات والجبس بورد</h3>
+        <p>تبدأ فخامة المكان من تناسق الخطوط الثلاثة: السقف والجدار والأرضية. عند تنفيذ <strong>أعمال الجبس بورد</strong> لتوزيع الإضاءة المخفية وبيوت النور، ثم تجهيز الجدران بأجود <strong>أعمال البويات</strong>، وختاماً <strong>تركيب أرضيات الباركيه</strong> مع العوازل والنعلات المتناسقة، تحصل على نتيجة متكاملة ترفع من قيمة العقار وجماليته.</p>
 
-      <h3>كيف تطلب خدمة تركيب أو معاينة في الرياض؟</h3>
-      <p>سواء كنت في شمال أو شرق أو غرب أو جنوب الرياض، يمكنك إرسال صورة الجدار أو المساحة التقريبية عبر الواتساب على الرقم <strong>0530395663</strong> للحصول على تقدير واضح وموعد تنفيذ مناسب، مع الالتزام بالنظافة والدقة في المواعيد.</p>
+        <h3>كيف تطلب خدمة تركيب أو معاينة في الرياض؟</h3>
+        <p>سواء كنت في شمال أو شرق أو غرب أو جنوب الرياض، يمكنك إرسال صورة الجدار أو المساحة التقريبية عبر الواتساب على الرقم <strong>0530395663</strong> للحصول على تقدير واضح وموعد تنفيذ مناسب، مع الالتزام بالنظافة والدقة في المواعيد.</p>
 
-      <div class="btns">
-        <a href="https://wa.me/966530395663?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%84%D9%84%D8%AF%D9%8A%D9%83%D9%88%D8%B1%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A8." target="_blank" data-track="whatsapp" class="btn-wa">💬 اطلب تسعيرك الآن عبر واتساب</a>
-        <a href="tel:0530395663" data-track="call" class="btn-call">📞 اتصل مباشرة: 0530395663</a>
+        <div class="btns">
+          <a href="https://wa.me/966530395663?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%84%D9%84%D8%AF%D9%8A%D9%83%D9%88%D8%B1%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A8." target="_blank" data-track="whatsapp" class="btn-wa">💬 اطلب تسعيرك الآن عبر واتساب</a>
+          <a href="tel:0530395663" data-track="call" class="btn-call">📞 اتصل مباشرة: 0530395663</a>
+        </div>
       </div>
     </article>
 
-    <!-- أقسام وحسابات التواصل القديمة -->
+    <!-- حسابات التواصل -->
     <section class="card" id="contact-section">
       <h2>حسابات التواصل</h2>
-      <div class="btns" style="margin-top:6px;">
-        <a href="https://www.facebook.com/share/1WxCXcTSi8/" target="_blank" class="btn-light">فيسبوك</a>
-        <a href="https://www.tiktok.com/@madinah9011" target="_blank" class="btn-light">تيك توك</a>
-        <a href="https://www.instagram.com/madna031?evlk=d2hiMGNrYm03aHh1" target="_blank" class="btn-light">إنستجرام</a>
+      <div class="contact-strip">
+        <a href="https://www.facebook.com/share/1WxCXcTSi8/" target="_blank" class="contact-chip">فيسبوك</a>
+        <a href="https://www.tiktok.com/@madinah9011" target="_blank" class="contact-chip">تيك توك</a>
+        <a href="https://www.instagram.com/madna031?evlk=d2hiMGNrYm03aHh1" target="_blank" class="contact-chip">إنستجرام</a>
       </div>
     </section>
   </main>
 
   <div class="sticky">
-    <a href="tel:0530395663" data-track="call" style="background: var(--teal-dark);">📞 اتصال: 0530395663</a>
-    <a href="https://wa.me/966530395663?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%84%D9%84%D8%AF%D9%8A%D9%83%D9%88%D8%B1%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A8." target="_blank" data-track="whatsapp" style="background: var(--wa);">💬 واتساب: 0530395663</a>
+    <a href="tel:0530395663" data-track="call" style="background: var(--gold); color: var(--navy);">📞 اتصال: 0530395663</a>
+    <a href="https://wa.me/966530395663?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%84%D9%84%D8%AF%D9%8A%D9%83%D9%88%D8%B1%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A8." target="_blank" data-track="whatsapp" style="background: var(--wa); color: #fff;">💬 واتساب: 0530395663</a>
   </div>
 
   <script>
     function smartServiceImg(el) {
-      var exts = ['jpeg', 'png', 'webp', 'JPEG', 'JPG', 'PNG'];
+      var slug = el.dataset.slug || '';
+      var candidates = [
+        'images/' + slug + '.jpg.jpeg',
+        'images/' + slug + '.jpeg',
+        'images/' + slug + '.png',
+        'images/' + slug + '.webp',
+        'image' + slug + '.jpg.jpeg',
+        slug + '.jpg.jpeg',
+        slug + '.jpg',
+        slug + '.png'
+      ];
       var idx = Number(el.dataset.idx || 0);
-      var base = el.dataset.base || '';
-      if (idx < exts.length && base) {
+      if (idx < candidates.length) {
         el.dataset.idx = idx + 1;
-        el.src = base + '.' + exts[idx];
+        el.src = candidates[idx];
       } else {
         el.onerror = null;
-        el.src = 'https://placehold.co/600x400/0f5c4c/ffffff?text=' + encodeURIComponent(el.alt || 'المدينة للديكور');
+        el.src = 'https://placehold.co/600x420/0c192c/e7c675?text=' + encodeURIComponent(el.alt || 'المدينة للديكور');
       }
     }
 
