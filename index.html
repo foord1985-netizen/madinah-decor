@@ -37,7 +37,6 @@
     body { background: var(--ivory); color: var(--ink); line-height: 1.75; padding-bottom: 84px; }
     .wrap { max-width: 1120px; margin: 0 auto; padding: 0 18px; }
 
-    /* Header */
     header {
       background: rgba(12, 25, 44, 0.97);
       backdrop-filter: blur(8px);
@@ -70,7 +69,6 @@
     }
     .nav-links a.active, .nav-links a:hover { background: var(--gold); color: var(--navy); border-color: var(--gold); }
 
-    /* Hero */
     .hero {
       background:
         radial-gradient(circle at 85% 20%, rgba(201,154,60,0.22), transparent 45%),
@@ -103,7 +101,6 @@
       border-radius: 10px;
     }
 
-    /* Cards & Typography */
     .card {
       background: var(--card);
       border: 1px solid var(--line);
@@ -120,7 +117,6 @@
     ul { padding-right: 20px; margin-bottom: 12px; }
     li { margin-bottom: 6px; color: #2b3648; }
 
-    /* Buttons */
     .btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
     .btn-wa { background: var(--wa); color: #fff; text-decoration: none; font-weight: 900; padding: 10px 20px; border-radius: 12px; display: inline-flex; align-items: center; gap: 6px; transition: 0.2s; }
     .btn-wa:hover { filter: brightness(1.07); }
@@ -129,7 +125,6 @@
     .btn-light { background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.25); text-decoration: none; font-weight: 800; padding: 10px 18px; border-radius: 12px; display: inline-flex; align-items: center; }
     .card .btn-light { background: var(--ivory); color: var(--navy); border: 1px solid var(--line); }
 
-    /* Services Grid */
     .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-top: 16px; }
     .service-card {
       background: #fff;
@@ -154,7 +149,6 @@
     .service-actions .s-wa { background: var(--wa); color: #fff; }
     .service-actions .s-call { background: var(--navy); color: var(--gold-light); border: 1px solid rgba(201,154,60,0.4); }
 
-    /* Gallery */
     .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; margin-top: 14px; }
     .pic { background: #fff; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; transition: 0.2s; }
     .pic:hover { border-color: var(--gold); transform: translateY(-2px); }
@@ -163,13 +157,11 @@
     .pic-bar span { font-size: 0.84rem; font-weight: 800; color: var(--navy); }
     .pic-bar a { background: var(--navy); color: var(--gold-light); text-decoration: none; font-size: 0.78rem; font-weight: 800; padding: 4px 11px; border-radius: 999px; }
 
-    /* SEO Article highlight */
     .seo-box { border-right: 4px solid var(--gold); padding-right: 16px; }
     .contact-strip { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
     .contact-chip { text-decoration: none; background: var(--navy); color: #fff; font-weight: 800; font-size: 0.9rem; padding: 9px 18px; border-radius: 12px; border: 1px solid rgba(201,154,60,0.45); }
     .contact-chip:hover { background: var(--gold); color: var(--navy); }
 
-    /* Sticky Bar */
     .sticky {
       position: fixed;
       bottom: 0;
@@ -232,7 +224,6 @@
   </section>
 
   <main class="wrap">
-    <!-- أولاً: قسم الخدمات والتركيب -->
     <section class="card" id="services">
       <div class="sec-head">
         <h2>خدمات التركيب والديكورات والمقاولات</h2>
@@ -242,7 +233,7 @@
       <div class="services-grid">
         <div class="service-card" id="service-wallpaper">
           <div class="service-img-wrap">
-            <img src="images/service-wallpaper.jpg" data-slug="service-wallpaper" data-idx="0" onerror="smartServiceImg(this)" alt="تركيب ورق الحائط بالرياض" loading="lazy" />
+            <img src="imagesservice-wallpaper.jpg.jpeg" alt="تركيب ورق الحائط بالرياض" loading="lazy" />
           </div>
           <div class="service-body">
             <div>
@@ -259,7 +250,7 @@
 
         <div class="service-card">
           <div class="service-img-wrap">
-            <img src="images/service-cladding.jpg" data-slug="service-cladding" data-idx="0" onerror="smartServiceImg(this)" alt="تركيب التكسيات للحماية من الرطوبة بالرياض" loading="lazy" />
+            <img src="imagesservice-cladding.jpg.jpeg" alt="تركيب التكسيات للحماية من الرطوبة بالرياض" loading="lazy" />
           </div>
           <div class="service-body">
             <div>
@@ -276,7 +267,7 @@
 
         <div class="service-card">
           <div class="service-img-wrap">
-            <img src="images/service-marble.jpg" data-slug="service-marble" data-idx="0" onerror="smartServiceImg(this)" alt="تركيب بديل الرخام PVC بالرياض" loading="lazy" />
+            <img src="imagesservice-marble.jpg.jpeg" alt="تركيب بديل الرخام PVC بالرياض" loading="lazy" />
           </div>
           <div class="service-body">
             <div>
@@ -293,7 +284,7 @@
 
         <div class="service-card">
           <div class="service-img-wrap">
-            <img src="images/service-parquet.jpg" data-slug="service-parquet" data-idx="0" onerror="smartServiceImg(this)" alt="تركيب أرضيات الباركيه بالرياض" loading="lazy" />
+            <img src="imagesservice-parquet.jpg.jpeg" alt="تركيب أرضيات الباركيه بالرياض" loading="lazy" />
           </div>
           <div class="service-body">
             <div>
@@ -310,7 +301,7 @@
 
         <div class="service-card">
           <div class="service-img-wrap">
-            <img src="images/service-painting.jpg" data-slug="service-painting" data-idx="0" onerror="smartServiceImg(this)" alt="أعمال البويات والدهانات بالرياض" loading="lazy" />
+            <img src="imagesservice-painting.jpg.jpeg" alt="أعمال البويات والدهانات بالرياض" loading="lazy" />
           </div>
           <div class="service-body">
             <div>
@@ -327,7 +318,7 @@
 
         <div class="service-card">
           <div class="service-img-wrap">
-            <img src="images/service-gypsum.jpg" data-slug="service-gypsum" data-idx="0" onerror="smartServiceImg(this)" alt="أعمال الجبس بورد بالرياض" loading="lazy" />
+            <img src="imagesservice-gypsum.jpg.jpeg" alt="أعمال الجبس بورد بالرياض" loading="lazy" />
           </div>
           <div class="service-body">
             <div>
@@ -344,7 +335,6 @@
       </div>
     </section>
 
-    <!-- ثانياً: معرض الصور القديم -->
     <section class="card" id="gallery-section">
       <div class="sec-head">
         <h2>نماذج بديل الرخام (معرض الصور)</h2>
@@ -353,7 +343,6 @@
       <div class="gallery" id="homeGallery"></div>
     </section>
 
-    <!-- ثالثاً: المقال القديم -->
     <article class="card" id="old-article">
       <h2>دليل بديل الرخام PVC بالرياض: المزايا والمقاسات والأسئلة الشائعة</h2>
       <p>يُعد <strong>بديل الرخام PVC</strong> من أبرز خيارات ديكور الجدران في الرياض لمن يبحث عن مظهر فخم يشبه الرخام الطبيعي بعروق ليزرية واضحة، مع تركيب سريع بدون تكسير وتكلفة عملية للفلل والشقق والمجالس والمكاتب.</p>
@@ -372,7 +361,6 @@
       <p><strong>س: كم مدة الضمان؟</strong><br />ج: يصل الضمان إلى 20 سنة على ثبات اللون واللمعان.</p>
     </article>
 
-    <!-- رابعاً: مقال فريد للأرشفة والسيو -->
     <article class="card" id="seo-article">
       <div class="seo-box">
         <h2>المدينة للديكورات والمقاولات بالرياض: دليلك الشامل لتشطيب وتجديد الجدران والأرضيات والأسقف</h2>
@@ -398,7 +386,6 @@
       </div>
     </article>
 
-    <!-- حسابات التواصل -->
     <section class="card" id="contact-section">
       <h2>حسابات التواصل</h2>
       <div class="contact-strip">
@@ -415,28 +402,6 @@
   </div>
 
   <script>
-    function smartServiceImg(el) {
-      var slug = el.dataset.slug || '';
-      var candidates = [
-        'images/' + slug + '.jpg.jpeg',
-        'images/' + slug + '.jpeg',
-        'images/' + slug + '.png',
-        'images/' + slug + '.webp',
-        'image' + slug + '.jpg.jpeg',
-        slug + '.jpg.jpeg',
-        slug + '.jpg',
-        slug + '.png'
-      ];
-      var idx = Number(el.dataset.idx || 0);
-      if (idx < candidates.length) {
-        el.dataset.idx = idx + 1;
-        el.src = candidates[idx];
-      } else {
-        el.onerror = null;
-        el.src = 'https://placehold.co/600x420/0c192c/e7c675?text=' + encodeURIComponent(el.alt || 'المدينة للديكور');
-      }
-    }
-
     function smartImg(el, n) {
       var exts = ['jpeg', 'jpg', 'png', 'webp', 'JPEG', 'JPG', 'PNG'];
       var idx = Number(el.dataset.idx || 0);
