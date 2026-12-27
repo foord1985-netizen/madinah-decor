@@ -57,7 +57,7 @@
 
     /* Services Grid */
     .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; margin-top: 14px; }
-    .service-card { background: #f7fcfa; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; }
+    .service-card { background: #f7fcfa; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; scroll-margin-top: 120px; }
     .service-img-wrap { width: 100%; height: 210px; background: #e8f5ef; overflow: hidden; }
     .service-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .service-body { padding: 14px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
@@ -96,10 +96,10 @@
         </div>
       </div>
       <nav class="nav-links">
-        <a href="#services" class="active">الخدمات والتركيب</a>
+        <a href="#service-wallpaper" class="active">تركيب ورق الحائط</a>
+        <a href="#services">الخدمات والتركيب</a>
         <a href="#gallery-section">معرض الصور</a>
         <a href="#old-article">دليل بديل الرخام</a>
-        <a href="#seo-article">مقال الديكورات والمقاولات</a>
         <a href="#contact-section">تواصل معنا</a>
       </nav>
     </div>
@@ -128,7 +128,7 @@
 
       <div class="services-grid">
         <!-- 1: تركيب ورق الحائط -->
-        <div class="service-card">
+        <div class="service-card" id="service-wallpaper">
           <div class="service-img-wrap">
             <img src="images/service-wallpaper.jpg" data-base="images/service-wallpaper" data-idx="0" onerror="smartServiceImg(this)" alt="تركيب ورق الحائط بالرياض" loading="lazy" />
           </div>
